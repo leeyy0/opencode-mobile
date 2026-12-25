@@ -1110,6 +1110,7 @@ private fun SessionComposerEnv.ComposerAreaContent(modifier: Modifier) {
                     }
                 }
                 ServerConnection()
+                HiddenUnderComposerPanel(host.composerPanelCovers) { ReadAloudBar(store) }
                 // iOS `callRows`: none while a docked request's panel holds the composer's surface.
                 VoiceCallRowsCard(
                     store = callStore,

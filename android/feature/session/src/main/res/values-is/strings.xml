@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Hleður…</string>
     <string name="session_media_earlier_failed">Ekki tókst að hlaða eldri skilaboðum. Athugaðu tenginguna og reyndu aftur.</string>
     <string name="session_media_earlier_nothing_new">Ekkert nýtt hér í skilaboðunum sem voru að hlaðast. Eldri skilaboð gætu haft meira.</string>
+    <string name="session_read_aloud_preparing">Undirbýr tal…</string>
+    <string name="session_read_aloud_speaking">Lest hátt…</string>
+    <string name="session_read_aloud_stop">Stöðva hálestur</string>
+    <string name="session_read_aloud_failed_title">Ekki tókst að lesa svarið hátt</string>
+    <string name="session_read_aloud_error_missing_key">Bættu við Shotgun API lykli í stillingunum.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun-lykillinn var hafnað eða vantar TTS heimildir.</string>
+    <string name="session_read_aloud_error_rate_limited">Tali er í tíðnimörkum. Reyndu aftur fljótlega.</string>
+    <string name="session_read_aloud_error_unavailable">Talþjónustan er ekki tiltæk.</string>
+    <string name="session_read_aloud_error_invalid_response">Talþjónustan skilaði óvæntu svar.</string>
+    <string name="session_read_aloud_error_playback">Ekki tókst að spila hljóðið.</string>
 </resources>

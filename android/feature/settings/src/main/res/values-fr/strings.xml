@@ -324,4 +324,9 @@
     <string name="settings_pairing_point_camera">Pointez la caméra vers le code QR</string>
     <string name="settings_pairing_paste_link">Coller le lien de couplage</string>
     <string name="settings_pairing_computer_hint">Sur votre ordinateur, ouvrez les paramètres d’OpenCode → Couplage, ou exécutez %1$s dans un terminal.</string>
+    <string name="settings_read_aloud_key">Clé API Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">Collez votre clé Shotgun</string>
+    <string name="settings_read_aloud_voice">Voix</string>
+    <string name="settings_read_aloud_speed">Vitesse</string>
+    <string name="settings_read_aloud_footer">Lit automatiquement les réponses terminées via le normaliseur de Shotgun et Azure Speech. La clé doit inclure les portées normalize et Azure.</string>
 </resources>

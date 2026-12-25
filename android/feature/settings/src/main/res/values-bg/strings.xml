@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">Насочете камерата към QR кода</string>
     <string name="settings_pairing_paste_link">Поставяне на връзка за сдвояване</string>
     <string name="settings_pairing_computer_hint">На компютъра отворете Настройки → Сдвояване в OpenCode или изпълнете %1$s в терминал.</string>
+    <string name="settings_read_aloud_key">API ключ за Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">Поставете ключа си за Shotgun</string>
+    <string name="settings_read_aloud_voice">Глас</string>
+    <string name="settings_read_aloud_speed">Скорост</string>
+    <string name="settings_read_aloud_footer">Автоматично чете завършените отговори чрез нормализатора на Shotgun и Azure Speech. Ключът трябва да има обхватите normalize и Azure.</string>
 </resources>

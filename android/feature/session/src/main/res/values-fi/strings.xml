@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Ladataan…</string>
     <string name="session_media_earlier_failed">Aiempien viestien lataus epäonnistui. Tarkista yhteytesi ja yritä uudelleen.</string>
     <string name="session_media_earlier_nothing_new">Juuri ladatuissa viesteissä ei ole mitään uutta. Aiemmissa voi olla lisää.</string>
+    <string name="session_read_aloud_preparing">Valmistellaan puheääntä…</string>
+    <string name="session_read_aloud_speaking">Luetaan ääneen…</string>
+    <string name="session_read_aloud_stop">Lopeta ääneen lukeminen</string>
+    <string name="session_read_aloud_failed_title">Vastauksen ääneen lukeminen epäonnistui</string>
+    <string name="session_read_aloud_error_missing_key">Lisää Shotgun API-avain asetuksiin.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun-avain hylättiin tai siitä puuttuu TTS-oikeudet.</string>
+    <string name="session_read_aloud_error_rate_limited">Puheelle on pyyntöraja. Yritä uudelleen hetken kuluttua.</string>
+    <string name="session_read_aloud_error_unavailable">Puhepalvelu ei ole saatavilla.</string>
+    <string name="session_read_aloud_error_invalid_response">Puhepalvelu palautti odottamattoman vastauksen.</string>
+    <string name="session_read_aloud_error_playback">Äänen toisto epäonnistui.</string>
 </resources>

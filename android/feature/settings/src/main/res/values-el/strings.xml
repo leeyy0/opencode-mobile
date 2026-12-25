@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">Στρέψτε την κάμερα στον κωδικό QR</string>
     <string name="settings_pairing_paste_link">Επικόλληση συνδέσμου ζευγοποίησης</string>
     <string name="settings_pairing_computer_hint">Στον υπολογιστή σας, ανοίξτε τις Ρυθμίσεις → Ζευγοποίηση του OpenCode ή εκτελέστε %1$s σε ένα τερματικό.</string>
+    <string name="settings_read_aloud_key">API κλειδί Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">Επικολλήστε το κλειδί σας Shotgun</string>
+    <string name="settings_read_aloud_voice">Φωνή</string>
+    <string name="settings_read_aloud_speed">Ταχύτητα</string>
+    <string name="settings_read_aloud_footer">Διαβάζει αυτόματα τις ολοκληρωμένες απαντήσεις μέσω του normalizer του Shotgun και του Azure Speech. Το κλειδί χρειάζεται τα δικαιώματα normalize και Azure.</string>
 </resources>

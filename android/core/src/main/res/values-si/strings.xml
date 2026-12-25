@@ -70,4 +70,5 @@
     <string name="core_this_device_name_tablet">ටැබ්ලටය</string>
     <string name="core_this_device_casual_name_phone">දුරකථනය</string>
     <string name="core_this_device_casual_name_tablet">ටැබ්ලටය</string>
+    <string name="core_experiment_read_aloud_title">හඬින් කියවන්න</string>
 </resources>

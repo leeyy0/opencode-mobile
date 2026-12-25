@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Laden…</string>
     <string name="session_media_earlier_failed">Eerdere uitvoer laden mislukt. Controleer je verbinding en probeer het opnieuw.</string>
     <string name="session_media_earlier_nothing_new">Niets nieuws in de zojuist geladen uitvoer. Eerdere uitvoer bevat mogelijk meer.</string>
+    <string name="session_read_aloud_preparing">Spraak voorbereiden…</string>
+    <string name="session_read_aloud_speaking">Voorlezen…</string>
+    <string name="session_read_aloud_stop">Voorlezen stoppen</string>
+    <string name="session_read_aloud_failed_title">Reactie voorlezen mislukt</string>
+    <string name="session_read_aloud_error_missing_key">Voeg je Shotgun API-sleutel toe in Instellingen.</string>
+    <string name="session_read_aloud_error_unauthorized">De Shotgun-sleutel is geweigerd of mist TTS-rechten.</string>
+    <string name="session_read_aloud_error_rate_limited">Voor spraak is een limiet bereikt. Probeer het binnenkort opnieuw.</string>
+    <string name="session_read_aloud_error_unavailable">De spraakdienst is niet beschikbaar.</string>
+    <string name="session_read_aloud_error_invalid_response">De spraakdienst gaf een onverwacht antwoord.</string>
+    <string name="session_read_aloud_error_playback">De audio kon niet worden afgespeeld.</string>
 </resources>

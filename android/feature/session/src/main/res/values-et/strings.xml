@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Laadimine…</string>
     <string name="session_media_earlier_failed">Varasemate sõnumite laadimine ebaõnnestus. Kontrolli ühendust ja proovi uuesti.</string>
     <string name="session_media_earlier_nothing_new">Äsja laaditud sõnumites pole siin midagi uut. Varasemates võib veel olla.</string>
+    <string name="session_read_aloud_preparing">Kõne ettevalmistamine…</string>
+    <string name="session_read_aloud_speaking">Loen ette…</string>
+    <string name="session_read_aloud_stop">Peata ettelugemine</string>
+    <string name="session_read_aloud_failed_title">Vastuse ettelugemine ebaõnnestus</string>
+    <string name="session_read_aloud_error_missing_key">Lisa oma Shotgun API klahv seadetes.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotguni klahv lükati tagasi või sellest puuduvad TTS-i õigused.</string>
+    <string name="session_read_aloud_error_rate_limited">Kõne teenus on piiratud. Proovi varsti uuesti.</string>
+    <string name="session_read_aloud_error_unavailable">Kõneteenus pole saadaval.</string>
+    <string name="session_read_aloud_error_invalid_response">Kõneteenus tagas ootamatu vastuse.</string>
+    <string name="session_read_aloud_error_playback">Heli esitamine ebaõnnestus.</string>
 </resources>

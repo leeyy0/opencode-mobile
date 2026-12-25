@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Heintar…</string>
     <string name="session_media_earlier_failed">Kundi ikki heinta eldri boð. Kanna sambandið og royn aftur.</string>
     <string name="session_media_earlier_nothing_new">Einki nýtt her í boðunum, sum júst vórðu heintað. Eldri boð kunnu hava meira.</string>
+    <string name="session_read_aloud_preparing">Ger klárt at tala…</string>
+    <string name="session_read_aloud_speaking">Lesur upp…</string>
+    <string name="session_read_aloud_stop">Steðga at lesa upp</string>
+    <string name="session_read_aloud_failed_title">Kundi ikki lesa svar upp</string>
+    <string name="session_read_aloud_error_missing_key">Legg tína Shotgun API lykil inn í innstillingar.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun lykillin varð víst burtur ella manglar TTS loyvi.</string>
+    <string name="session_read_aloud_error_rate_limited">Talan er markerað fyri nógvar umbønin. Royn aftur um eina stund.</string>
+    <string name="session_read_aloud_error_unavailable">Røðutænastan er ikki tøk.</string>
+    <string name="session_read_aloud_error_invalid_response">Røðutænastan svaraði við óvænta svar.</string>
+    <string name="session_read_aloud_error_playback">Ljóðið kundi ikki spælt.</string>
 </resources>

@@ -329,4 +329,14 @@
     <string name="session_media_loading_earlier">로딩 중…</string>
     <string name="session_media_earlier_failed">이전 메시지를 불러올 수 없어요. 연결을 확인하고 다시 시도해 주세요.</string>
     <string name="session_media_earlier_nothing_new">방금 불러온 메시지에는 새로운 내용이 없어요. 더 이전 메시지에는 있을 수 있어요.</string>
+    <string name="session_read_aloud_preparing">음성 준비 중…</string>
+    <string name="session_read_aloud_speaking">소리 내어 읽는 중…</string>
+    <string name="session_read_aloud_stop">소리 내어 읽기 중지</string>
+    <string name="session_read_aloud_failed_title">답장을 소리 내어 읽을 수 없어요</string>
+    <string name="session_read_aloud_error_missing_key">설정에서 Shotgun API 키를 추가하세요.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun 키가 거부되었거나 TTS 권한이 없습니다.</string>
+    <string name="session_read_aloud_error_rate_limited">음성 요청 한도를 초과했어요. 잠시 후 다시 시도하세요.</string>
+    <string name="session_read_aloud_error_unavailable">음성 서비스를 사용할 수 없어요.</string>
+    <string name="session_read_aloud_error_invalid_response">음성 서비스에서 예상치 못한 응답을 반환했어요.</string>
+    <string name="session_read_aloud_error_playback">오디오를 재생할 수 없어요.</string>
 </resources>

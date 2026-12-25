@@ -314,4 +314,9 @@
     <string name="settings_pairing_point_camera">Halakan kamera anda ke kod QR</string>
     <string name="settings_pairing_paste_link">Tampal pautan pemasangan</string>
     <string name="settings_pairing_computer_hint">Pada komputer anda, buka Tetapan → Memasangkan dalam OpenCode, atau jalankan %1$s dalam terminal.</string>
+    <string name="settings_read_aloud_key">Kunci API Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">Tampal kunci Shotgun anda</string>
+    <string name="settings_read_aloud_voice">Suara</string>
+    <string name="settings_read_aloud_speed">Kelajuan</string>
+    <string name="settings_read_aloud_footer">Membaca balasan selesai secara automatik melalui penormal Shotgun dan Azure Speech. Kunci itu memerlukan skop normalize dan Azure.</string>
 </resources>

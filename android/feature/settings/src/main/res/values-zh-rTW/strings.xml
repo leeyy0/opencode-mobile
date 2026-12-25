@@ -314,4 +314,9 @@
     <string name="settings_pairing_point_camera">將相機對準 QR 碼</string>
     <string name="settings_pairing_paste_link">貼上配對連結</string>
     <string name="settings_pairing_computer_hint">在電腦上開啟 OpenCode 的「設定 → 配對」，或在終端機執行 %1$s。</string>
+    <string name="settings_read_aloud_key">Shotgun API 金鑰</string>
+    <string name="settings_read_aloud_key_placeholder">貼上你的 Shotgun 金鑰</string>
+    <string name="settings_read_aloud_voice">語音</string>
+    <string name="settings_read_aloud_speed">速度</string>
+    <string name="settings_read_aloud_footer">自動透過 Shotgun 的 normalizer 和 Azure Speech 朗讀已完成的回覆。這把金鑰需要具备 normalize 和 Azure 權限。</string>
 </resources>

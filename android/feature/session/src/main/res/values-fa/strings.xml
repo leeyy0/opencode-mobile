@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">در حال بارگیری…</string>
     <string name="session_media_earlier_failed">بارگیری پیام‌های قبلی ممکن نشد. اتصال خود را بررسی کنید و دوباره تلاش کنید.</string>
     <string name="session_media_earlier_nothing_new">در پیام‌هایی که تازه بارگیری شدند مورد جدیدی نیست. ممکن است در پیام‌های قبلی موارد بیشتری باشد.</string>
+    <string name="session_read_aloud_preparing">در حال آماده‌سازی گفتار…</string>
+    <string name="session_read_aloud_speaking">در حال بلندخوانی…</string>
+    <string name="session_read_aloud_stop">توقف بلندخوانی</string>
+    <string name="session_read_aloud_failed_title">بلندخوانی پاسخ ممکن نشد</string>
+    <string name="session_read_aloud_error_missing_key">کلید API Shotgun را در تنظیمات اضافه کنید.</string>
+    <string name="session_read_aloud_error_unauthorized">کلید Shotgun رد شد یا دسترسی TTS ندارد.</string>
+    <string name="session_read_aloud_error_rate_limited">گفتار به محدودیت نرخ درخواست خورده است. کمی بعد دوباره تلاش کنید.</string>
+    <string name="session_read_aloud_error_unavailable">سرویس گفتار در دسترس نیست.</string>
+    <string name="session_read_aloud_error_invalid_response">سرویس گفتار پاسخی غیرمنتظره برگرداند.</string>
+    <string name="session_read_aloud_error_playback">پخش صدا ممکن نشد.</string>
 </resources>

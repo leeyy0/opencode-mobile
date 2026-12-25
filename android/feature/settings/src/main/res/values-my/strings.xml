@@ -314,4 +314,9 @@
     <string name="settings_pairing_point_camera">ကင်မရာကို QR ကုဒ်ဆီ ချိန်ပါ</string>
     <string name="settings_pairing_paste_link">တွဲချိတ်လင့်ခ်ကို ကူးထည့်ပါ</string>
     <string name="settings_pairing_computer_hint">ကွန်ပျူတာတွင် OpenCode ၏ ဆက်တင်များ → တွဲချိတ်ခြင်းကို ဖွင့်ပါ၊ သို့မဟုတ် terminal တွင် %1$s ကို လုပ်ဆောင်ပါ။</string>
+    <string name="settings_read_aloud_key">Shotgun API သော့</string>
+    <string name="settings_read_aloud_key_placeholder">သင့် Shotgun သော့ကို ကူးထည့်ပါ</string>
+    <string name="settings_read_aloud_voice">အသံ</string>
+    <string name="settings_read_aloud_speed">အမြန်နှုန်း</string>
+    <string name="settings_read_aloud_footer">ပြီးစီးပြီဖြစ်သော ပြန်စာများကို Shotgun ၏ normalizer နှင့် Azure Speech ကို အသုံးပြု၍ အလိုအလျောက် အသံဖြင့် ဖတ်ပေးသည်။ သော့တွင် normalize နှင့် Azure scope များ လိုအပ်သည်။</string>
 </resources>

@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">دوربین را به سمت کد QR بگیرید</string>
     <string name="settings_pairing_paste_link">چسباندن پیوند جفت‌سازی</string>
     <string name="settings_pairing_computer_hint">در رایانه خود، تنظیمات ← جفت‌سازی را در OpenCode باز کنید یا %1$s را در ترمینال اجرا کنید.</string>
+    <string name="settings_read_aloud_key">کلید API Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">کلید Shotgun خود را بچسبانید</string>
+    <string name="settings_read_aloud_voice">صدا</string>
+    <string name="settings_read_aloud_speed">سرعت</string>
+    <string name="settings_read_aloud_footer">پاسخ‌های تکمیل‌شده را به‌صورت خودکار از طریق نرمال‌ساز Shotgun و Azure Speech می‌خواند. این کلید به scopeهای normalize و Azure نیاز دارد.</string>
 </resources>

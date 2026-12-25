@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">لوڈ ہو رہیا اے…</string>
     <string name="session_media_earlier_failed">پہلاں دے سنیہے لوڈ نئیں ہو سکے۔ اپنا کنکشن چیک کرو تے فیر کوشش کرو۔</string>
     <string name="session_media_earlier_nothing_new">ہنے لوڈ ہوئے سنیہیاں وچ ایتھے کجھ نواں نئیں۔ پہلاں والیاں وچ ہور ہو سکدا اے۔</string>
+    <string name="session_read_aloud_preparing">بول چال دی تیاری ہو رہی اے…</string>
+    <string name="session_read_aloud_speaking">بول کے پڑھیا جا رہیا اے…</string>
+    <string name="session_read_aloud_stop">بول کے پڑھنا روکو</string>
+    <string name="session_read_aloud_failed_title">جواب بول کے نئیں پڑھیا جا سکیا</string>
+    <string name="session_read_aloud_error_missing_key">ترتیبات وچ اپنی Shotgun API کلید شامل کرو۔</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun کلید رد ہو گئی یا وچ TTS اسکوپ نئیں ہن۔</string>
+    <string name="session_read_aloud_error_rate_limited">بول چال ریٹ لمٹ وچ اے۔ تھوڑی دیر وچ فیر کوشش کرو۔</string>
+    <string name="session_read_aloud_error_unavailable">بول چال سروس دستیاب نئیں۔</string>
+    <string name="session_read_aloud_error_invalid_response">بول چال سروس نے غیر متوقع جواب دتا۔</string>
+    <string name="session_read_aloud_error_playback">آڈیو نئیں چل سکی۔</string>
 </resources>

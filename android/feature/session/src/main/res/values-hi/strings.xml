@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">लोड हो रहा है…</string>
     <string name="session_media_earlier_failed">पहले के संदेश लोड नहीं हो सके। अपना कनेक्शन जाँचें और फिर से कोशिश करें।</string>
     <string name="session_media_earlier_nothing_new">अभी लोड हुए संदेशों में कुछ नया नहीं है। पहले के संदेशों में और कुछ हो सकता है।</string>
+    <string name="session_read_aloud_preparing">बोलने की तैयारी हो रही है…</string>
+    <string name="session_read_aloud_speaking">ज़ोर से पढ़ा जा रहा है…</string>
+    <string name="session_read_aloud_stop">ज़ोर से पढ़ना रोकें</string>
+    <string name="session_read_aloud_failed_title">जवाब ज़ोर से नहीं पढ़ा जा सका</string>
+    <string name="session_read_aloud_error_missing_key">अपनी Shotgun API कुंजी सेटिंग्स में जोड़ें।</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun कुंजी अस्वीकार कर दी गई या उसमें TTS की अनुमतियाँ नहीं हैं।</string>
+    <string name="session_read_aloud_error_rate_limited">बोलने की सेवा की दर सीमित है। थोड़ी देर में फिर कोशिश करें।</string>
+    <string name="session_read_aloud_error_unavailable">बोलने की सेवा उपलब्ध नहीं है।</string>
+    <string name="session_read_aloud_error_invalid_response">बोलने की सेवा ने अनपेक्षित प्रतिक्रिया लौटाई।</string>
+    <string name="session_read_aloud_error_playback">ऑडियो नहीं चल सका।</string>
 </resources>

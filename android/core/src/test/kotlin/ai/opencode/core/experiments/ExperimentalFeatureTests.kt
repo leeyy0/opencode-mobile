@@ -102,7 +102,7 @@ class ExperimentalFeatureTests {
             ),
             ExperimentalGroup.drawer.features,
         )
-        assertEquals(listOf(ExperimentalFeature.inAppBrowser), ExperimentalGroup.transcript.features)
+        assertEquals(listOf(ExperimentalFeature.inAppBrowser, ExperimentalFeature.readAloud), ExperimentalGroup.transcript.features)
         assertEquals(listOf("Composer", "Calls", "Drawer", "Transcript"), ExperimentalGroup.entries.map { it.title })
     }
 

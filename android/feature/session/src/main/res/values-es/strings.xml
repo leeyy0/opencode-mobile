@@ -349,4 +349,14 @@
     <string name="session_media_loading_earlier">Cargando…</string>
     <string name="session_media_earlier_failed">No se pudieron cargar los mensajes anteriores. Comprueba tu conexión y vuelve a intentarlo.</string>
     <string name="session_media_earlier_nothing_new">No hay nada nuevo en los mensajes recién cargados. Puede que los anteriores tengan más.</string>
+    <string name="session_read_aloud_preparing">Preparando la voz…</string>
+    <string name="session_read_aloud_speaking">Leyendo en voz alta…</string>
+    <string name="session_read_aloud_stop">Detener lectura en voz alta</string>
+    <string name="session_read_aloud_failed_title">No se pudo leer la respuesta en voz alta</string>
+    <string name="session_read_aloud_error_missing_key">Añade tu clave API de Shotgun en Ajustes.</string>
+    <string name="session_read_aloud_error_unauthorized">La clave de Shotgun fue rechazada o no tiene permisos de TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">El servicio de voz alcanzó el límite de solicitudes. Vuelve a intentarlo en un momento.</string>
+    <string name="session_read_aloud_error_unavailable">El servicio de voz no está disponible.</string>
+    <string name="session_read_aloud_error_invalid_response">El servicio de voz devolvió una respuesta inesperada.</string>
+    <string name="session_read_aloud_error_playback">No se pudo reproducir el audio.</string>
 </resources>

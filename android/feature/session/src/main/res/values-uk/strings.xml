@@ -359,4 +359,14 @@
     <string name="session_media_loading_earlier">Завантаження…</string>
     <string name="session_media_earlier_failed">Не вдалося завантажити попередні повідомлення. Перевірте підключення й спробуйте ще раз.</string>
     <string name="session_media_earlier_nothing_new">У щойно завантажених повідомленнях нічого нового. Можливо, у попередніх є більше.</string>
+    <string name="session_read_aloud_preparing">Підготовка мовлення…</string>
+    <string name="session_read_aloud_speaking">Читання вголос…</string>
+    <string name="session_read_aloud_stop">Зупинити читання вголос</string>
+    <string name="session_read_aloud_failed_title">Не вдалося прочитати відповідь вголос</string>
+    <string name="session_read_aloud_error_missing_key">Додайте свій ключ Shotgun API в налаштуваннях.</string>
+    <string name="session_read_aloud_error_unauthorized">Ключ Shotgun відхилено або в ньому немає прав TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">Перевищено ліміт запитів на мовлення. Спробуйте ще раз трохи згодом.</string>
+    <string name="session_read_aloud_error_unavailable">Сервіс мовлення недоступний.</string>
+    <string name="session_read_aloud_error_invalid_response">Сервіс мовлення повернув неочікувану відповідь.</string>
+    <string name="session_read_aloud_error_playback">Не вдалося відтворити аудіо.</string>
 </resources>

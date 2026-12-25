@@ -69,4 +69,5 @@
     <string name="core_this_device_name_tablet">태블릿</string>
     <string name="core_this_device_casual_name_phone">휴대폰</string>
     <string name="core_this_device_casual_name_tablet">태블릿</string>
+    <string name="core_experiment_read_aloud_title">소리 내어 읽기</string>
 </resources>

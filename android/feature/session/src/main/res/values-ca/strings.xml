@@ -349,4 +349,14 @@
     <string name="session_media_loading_earlier">Carregant…</string>
     <string name="session_media_earlier_failed">No s\'han pogut carregar els missatges anteriors. Comprova la connexió i torna-ho a provar.</string>
     <string name="session_media_earlier_nothing_new">Als missatges que s\'acaben de carregar no hi ha res de nou. Els anteriors potser en tenen més.</string>
+    <string name="session_read_aloud_preparing">Preparant la veu…</string>
+    <string name="session_read_aloud_speaking">Llegint en veu alta…</string>
+    <string name="session_read_aloud_stop">Atura la lectura en veu alta</string>
+    <string name="session_read_aloud_failed_title">No s\'ha pogut llegir la resposta en veu alta</string>
+    <string name="session_read_aloud_error_missing_key">Afegeix la tecla API de Shotgun a la configuració.</string>
+    <string name="session_read_aloud_error_unauthorized">La tecla de Shotgun ha estat rebutjada o li falten àmbits de TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">El servei de veu té límit de sol·licituds. Torna-ho a provar d\'aquí a una estona.</string>
+    <string name="session_read_aloud_error_unavailable">El servei de veu no està disponible.</string>
+    <string name="session_read_aloud_error_invalid_response">El servei de veu ha retornat una resposta inesperada.</string>
+    <string name="session_read_aloud_error_playback">No s\'ha pogut reproduir l\'àudio.</string>
 </resources>

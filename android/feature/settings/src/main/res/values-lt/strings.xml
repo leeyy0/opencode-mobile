@@ -329,4 +329,9 @@
     <string name="settings_pairing_point_camera">Nukreipkite kamerą į QR kodą</string>
     <string name="settings_pairing_paste_link">Įklijuoti susiejimo nuorodą</string>
     <string name="settings_pairing_computer_hint">Kompiuteryje atidarykite OpenCode nustatymus → Susiejimas arba terminale paleiskite %1$s.</string>
+    <string name="settings_read_aloud_key">Shotgun API raktas</string>
+    <string name="settings_read_aloud_key_placeholder">Įklijuokite savo Shotgun raktą</string>
+    <string name="settings_read_aloud_voice">Balsas</string>
+    <string name="settings_read_aloud_speed">Greitis</string>
+    <string name="settings_read_aloud_footer">Atliktus atsakymus skaito automatiškai per „Shotgun“ normalizatorių ir „Azure Speech“. Raktui reikia „normalize“ ir „Azure“ apimčių.</string>
 </resources>

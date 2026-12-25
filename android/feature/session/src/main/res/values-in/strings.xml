@@ -329,4 +329,14 @@
     <string name="session_media_loading_earlier">Memuat…</string>
     <string name="session_media_earlier_failed">Gagal memuat pesan sebelumnya. Periksa koneksi Anda lalu coba lagi.</string>
     <string name="session_media_earlier_nothing_new">Tidak ada yang baru di pesan yang baru dimuat. Pesan sebelumnya mungkin masih ada isinya.</string>
+    <string name="session_read_aloud_preparing">Menyiapkan suara…</string>
+    <string name="session_read_aloud_speaking">Membacakan…</string>
+    <string name="session_read_aloud_stop">Hentikan pembacaan</string>
+    <string name="session_read_aloud_failed_title">Gagal membacakan balasan</string>
+    <string name="session_read_aloud_error_missing_key">Tambahkan kunci API Shotgun Anda di Pengaturan.</string>
+    <string name="session_read_aloud_error_unauthorized">Kunci Shotgun ditolak atau tidak memiliki cakupan TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">Laju ucapan dibatasi. Coba lagi sebentar lagi.</string>
+    <string name="session_read_aloud_error_unavailable">Layanan suara tidak tersedia.</string>
+    <string name="session_read_aloud_error_invalid_response">Layanan suara mengembalikan respons yang tidak terduga.</string>
+    <string name="session_read_aloud_error_playback">Audio tidak dapat diputar.</string>
 </resources>

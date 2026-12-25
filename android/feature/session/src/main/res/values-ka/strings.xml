@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">იტვირთება…</string>
     <string name="session_media_earlier_failed">წინა შეტყობინებების ჩატვირთვა ვერ მოხერხდა. შეამოწმეთ კავშირი და სცადეთ ხელახლა.</string>
     <string name="session_media_earlier_nothing_new">ახლახან ჩატვირთულ შეტყობინებებში ახალი არაფერია. შესაძლოა, უფრო ძველებში მეტი იყოს.</string>
+    <string name="session_read_aloud_preparing">მეტყველება მზადდება…</string>
+    <string name="session_read_aloud_speaking">ხმამაღლა კითხვა…</string>
+    <string name="session_read_aloud_stop">ხმამაღლა კითხვის შეჩერება</string>
+    <string name="session_read_aloud_failed_title">პასუხის ხმამაღლა წაკითხვა ვერ მოხერხდა</string>
+    <string name="session_read_aloud_error_missing_key">დაამატეთ თქვენი Shotgun API გასაღები პარამეტრებში.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun-ის გასაღები უარყოფილია ან არ აქვს TTS უფლებებს.</string>
+    <string name="session_read_aloud_error_rate_limited">მეტყველების ლიმიტი ამოიწურა. სცადეთ ცოტა ხანში.</string>
+    <string name="session_read_aloud_error_unavailable">მეტყველების სერვისი მიუწვდომელია.</string>
+    <string name="session_read_aloud_error_invalid_response">მეტყველების სერვისმა მოულოდნელი პასუხი დააბრუნა.</string>
+    <string name="session_read_aloud_error_playback">აუდიოს დაკვრა ვერ მოხერხდა.</string>
 </resources>

@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">Vend myndatólinum móti QR-kotuni</string>
     <string name="settings_pairing_paste_link">Set paringarleinkju inn</string>
     <string name="settings_pairing_computer_hint">Opna innstillingarnar í OpenCode → Paring á telduni, ella koyr %1$s í eini farstøð.</string>
+    <string name="settings_read_aloud_key">Shotgun API lykil</string>
+    <string name="settings_read_aloud_key_placeholder">Set Shotgun-lykil inn</string>
+    <string name="settings_read_aloud_voice">Rødd</string>
+    <string name="settings_read_aloud_speed">Ferð</string>
+    <string name="settings_read_aloud_footer">Les liðugt svar sjálvvirkt gjøgnum Shotgun sin normalizer og Azure Speech. Lykilin skal hava normalize og Azure scope.</string>
 </resources>

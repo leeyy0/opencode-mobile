@@ -71,4 +71,5 @@
     <string name="core_this_device_name_tablet">tableta</string>
     <string name="core_this_device_casual_name_phone">teléfono</string>
     <string name="core_this_device_casual_name_tablet">tableta</string>
+    <string name="core_experiment_read_aloud_title">Leer en voz alta</string>
 </resources>

@@ -329,4 +329,14 @@
     <string name="session_media_loading_earlier">ກຳລັງໂຫຼດ…</string>
     <string name="session_media_earlier_failed">ໂຫຼດຂໍ້ຄວາມກ່ອນໜ້າບໍ່ໄດ້. ກວດການເຊື່ອມຕໍ່ຂອງເຈົ້າແລ້ວລອງໃໝ່.</string>
     <string name="session_media_earlier_nothing_new">ຂໍ້ຄວາມທີ່ຫາກໍໂຫຼດບໍ່ມີຫຍັງໃໝ່. ຂໍ້ຄວາມກ່ອນໜ້າອາດມີເພີ່ມ.</string>
+    <string name="session_read_aloud_preparing">ກຳລັງກຽມສຽງເວົ້າ…</string>
+    <string name="session_read_aloud_speaking">ກຳລັງອ່ານສຽງອອກ…</string>
+    <string name="session_read_aloud_stop">ຢຸດອ່ານສຽງອອກ</string>
+    <string name="session_read_aloud_failed_title">ອ່ານສຽງອອກບໍ່ໄດ້</string>
+    <string name="session_read_aloud_error_missing_key">ເພີ່ມລະຫັດ API Shotgun ຂອງເຈົ້າໃນການຕັ້ງຄ່າ.</string>
+    <string name="session_read_aloud_error_unauthorized">ລະຫັດ Shotgun ຖືກປະຕິເສດ ຫຼືຂາດສິດ TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">ສຽງເວົ້າຖືກຈຳກັດຄວາມຖີ່. ລອງໃໝ່ອີກສັກນ້ອຍ.</string>
+    <string name="session_read_aloud_error_unavailable">ບໍລິການສຽງເວົ້າບໍ່ພ້ອມໃຊ້ງານ.</string>
+    <string name="session_read_aloud_error_invalid_response">ບໍລິການສຽງເວົ້າສົ່ງຄຳຕອບທີ່ບໍ່ຄາດຄິດກັບມາ.</string>
+    <string name="session_read_aloud_error_playback">ຫຼິ້ນສຽງບໍ່ໄດ້.</string>
 </resources>

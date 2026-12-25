@@ -71,6 +71,11 @@ enum class ExperimentalFeature(
 
     // Transcript
     inAppBrowser("in-app-browser", R.string.core_experiment_in_app_browser_title, ExperimentalGroup.transcript, "safari"),
+    readAloud(
+        "read-aloud", R.string.core_experiment_read_aloud_title, ExperimentalGroup.transcript, "speaker.wave.2.fill",
+        // Sends replies to a speech service.
+        joinsAll = false,
+    ),
 
     // Removed; kept only until the modules that still read them port the removal.
 

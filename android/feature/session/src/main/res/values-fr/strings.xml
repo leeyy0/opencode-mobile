@@ -349,4 +349,14 @@
     <string name="session_media_loading_earlier">Chargement…</string>
     <string name="session_media_earlier_failed">Impossible de charger les messages précédents. Vérifiez votre connexion et réessayez.</string>
     <string name="session_media_earlier_nothing_new">Rien de nouveau dans les messages qui viennent d’être chargés. Les messages précédents en contiennent peut-être davantage.</string>
+    <string name="session_read_aloud_preparing">Préparation de la synthèse vocale…</string>
+    <string name="session_read_aloud_speaking">Lecture à voix haute…</string>
+    <string name="session_read_aloud_stop">Arrêter la lecture à voix haute</string>
+    <string name="session_read_aloud_failed_title">Impossible de lire la réponse à voix haute</string>
+    <string name="session_read_aloud_error_missing_key">Ajoutez votre clé API Shotgun dans les Paramètres.</string>
+    <string name="session_read_aloud_error_unauthorized">La clé Shotgun a été refusée ou ne dispose pas des scopes TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">La synthèse vocale est soumise à une limite de requêtes. Réessayez bientôt.</string>
+    <string name="session_read_aloud_error_unavailable">Le service de synthèse vocale est indisponible.</string>
+    <string name="session_read_aloud_error_invalid_response">Le service de synthèse vocale a renvoyé une réponse inattendue.</string>
+    <string name="session_read_aloud_error_playback">L’audio n’a pas pu être lu.</string>
 </resources>

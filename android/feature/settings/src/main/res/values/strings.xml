@@ -252,6 +252,13 @@
     <string name="settings_voice_key_missing">Missing</string>
     <string name="settings_voice_preview_disabled_hint">Add your %1$s key to preview voices</string>
 
+    <!-- Experimental › Read Aloud -->
+    <string name="settings_read_aloud_key">Shotgun API Key</string>
+    <string name="settings_read_aloud_key_placeholder">Paste your Shotgun key</string>
+    <string name="settings_read_aloud_voice">Voice</string>
+    <string name="settings_read_aloud_speed">Speed</string>
+    <string name="settings_read_aloud_footer">Reads completed replies automatically through Shotgun’s normalizer and Azure Speech. The key needs the normalize and Azure scopes.</string>
+
     <!-- Voice › Voice Picker -->
     <string name="settings_voice_picker_add_key_footer">Add your %1$s key to preview voices.</string>
     <string name="settings_voice_picker_unavailable_footer">%1$s isn’t available on %2$s, so calls use %3$s.</string>

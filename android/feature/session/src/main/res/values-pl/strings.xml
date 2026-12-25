@@ -359,4 +359,14 @@
     <string name="session_media_loading_earlier">Ładowanie…</string>
     <string name="session_media_earlier_failed">Nie udało się wczytać wcześniejszych wiadomości. Sprawdź połączenie i spróbuj ponownie.</string>
     <string name="session_media_earlier_nothing_new">W właśnie wczytanych wiadomościach nie ma nic nowego. Wcześniejsze mogą zawierać więcej.</string>
+    <string name="session_read_aloud_preparing">Przygotowywanie mowy…</string>
+    <string name="session_read_aloud_speaking">Czytanie na głos…</string>
+    <string name="session_read_aloud_stop">Zatrzymaj czytanie na głos</string>
+    <string name="session_read_aloud_failed_title">Nie udało się odczytać odpowiedzi na głos</string>
+    <string name="session_read_aloud_error_missing_key">Dodaj swój klucz API Shotgun w ustawieniach.</string>
+    <string name="session_read_aloud_error_unauthorized">Klucz Shotgun został odrzucony lub nie ma uprawnień TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">Usługa mowy ma limit żądań. Spróbuj ponownie za chwilę.</string>
+    <string name="session_read_aloud_error_unavailable">Usługa mowy jest niedostępna.</string>
+    <string name="session_read_aloud_error_invalid_response">Usługa mowy zwróciła nieoczekiwaną odpowiedź.</string>
+    <string name="session_read_aloud_error_playback">Nie udało się odtworzyć dźwięku.</string>
 </resources>

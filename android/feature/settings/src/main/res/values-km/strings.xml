@@ -314,4 +314,9 @@
     <string name="settings_pairing_point_camera">តម្រង់កាមេរ៉ាទៅកូដ QR</string>
     <string name="settings_pairing_paste_link">បិទភ្ជាប់តំណផ្គូផ្គង</string>
     <string name="settings_pairing_computer_hint">នៅលើកុំព្យូទ័រ បើកការកំណត់ → កំពុងផ្គូផ្គង របស់ OpenCode ឬដំណើរការ %1$s ក្នុងស្ថានីយ។</string>
+    <string name="settings_read_aloud_key">សោ API Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">បិទភ្ជាប់សោ Shotgun របស់អ្នក</string>
+    <string name="settings_read_aloud_voice">សំឡេង</string>
+    <string name="settings_read_aloud_speed">ល្បឿន</string>
+    <string name="settings_read_aloud_footer">អានការឆ្លើយតបដែលបានបញ្ចប់ដោយស្វ័យប្រវត្តិ តាមរយៈ normalizer របស់ Shotgun និង Azure Speech។ សោនេះត្រូវការ scope normalize និង Azure។</string>
 </resources>

@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">მიმართეთ კამერა QR კოდისკენ</string>
     <string name="settings_pairing_paste_link">დაწყვილების ბმულის ჩასმა</string>
     <string name="settings_pairing_computer_hint">კომპიუტერზე გახსენით OpenCode-ის პარამეტრები → დაწყვილება, ან ტერმინალში გაუშვით %1$s.</string>
+    <string name="settings_read_aloud_key">Shotgun API გასაღები</string>
+    <string name="settings_read_aloud_key_placeholder">ჩასვით თქვენი Shotgun-ის გასაღები</string>
+    <string name="settings_read_aloud_voice">ხმა</string>
+    <string name="settings_read_aloud_speed">სიჩქარე</string>
+    <string name="settings_read_aloud_footer">დასრულებულ პასუხებს ავტომატურად კითხულობს Shotgun-ის ნორმალაიზერით და Azure Speech-ით. გასაღებს სჭირდება normalize და Azure სკოპები.</string>
 </resources>

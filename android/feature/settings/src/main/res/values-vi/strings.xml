@@ -314,4 +314,9 @@
     <string name="settings_pairing_point_camera">Hướng camera vào mã QR</string>
     <string name="settings_pairing_paste_link">Dán liên kết ghép cặp</string>
     <string name="settings_pairing_computer_hint">Trên máy tính, mở Cài đặt → Ghép cặp trong OpenCode, hoặc chạy %1$s trong terminal.</string>
+    <string name="settings_read_aloud_key">Khóa API Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">Dán khóa Shotgun của bạn</string>
+    <string name="settings_read_aloud_voice">Giọng nói</string>
+    <string name="settings_read_aloud_speed">Tốc độ</string>
+    <string name="settings_read_aloud_footer">Tự động đọc các phản hồi đã hoàn thành qua bộ chuẩn hóa của Shotgun và Azure Speech. Khóa này cần các quyền normalize và Azure.</string>
 </resources>

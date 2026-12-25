@@ -359,4 +359,14 @@
     <string name="session_media_loading_earlier">Įkeliama…</string>
     <string name="session_media_earlier_failed">Nepavyko įkelti ankstesnių žinučių. Patikrinkite ryšį ir bandykite dar kartą.</string>
     <string name="session_media_earlier_nothing_new">Ką tik įkeltose žinutėse nieko naujo. Ankstesnėse gali būti daugiau.</string>
+    <string name="session_read_aloud_preparing">Ruošiama kalba…</string>
+    <string name="session_read_aloud_speaking">Skaityta garsiai…</string>
+    <string name="session_read_aloud_stop">Stabdyti skaitymą garsiai</string>
+    <string name="session_read_aloud_failed_title">Nepavyko skaityti atsakymo garsiai</string>
+    <string name="session_read_aloud_error_missing_key">Pridėkite savo Shotgun API raktą nustatymuose.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun raktas atmestas arba jam trūksta TTS apričių.</string>
+    <string name="session_read_aloud_error_rate_limited">Kalbos greitis ribojamas. Bandykite dar kartą netrukus.</string>
+    <string name="session_read_aloud_error_unavailable">Kalbos paslauga nepasiekiama.</string>
+    <string name="session_read_aloud_error_invalid_response">Kalbos paslauga grąžino netikėtą atsakymą.</string>
+    <string name="session_read_aloud_error_playback">Nepavyko paleisti garso.</string>
 </resources>

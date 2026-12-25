@@ -43,6 +43,17 @@
     <string name="session_dictation_finishing_description">Finishing dictation</string>
     <string name="session_dictation_stop_recording_description">Stop recording</string>
     <string name="session_dictation_stop_recording_hint">Put the words in your message</string>
+    <!-- Read aloud -->
+    <string name="session_read_aloud_preparing">Preparing speech…</string>
+    <string name="session_read_aloud_speaking">Reading aloud…</string>
+    <string name="session_read_aloud_stop">Stop reading aloud</string>
+    <string name="session_read_aloud_failed_title">Couldn’t Read Reply Aloud</string>
+    <string name="session_read_aloud_error_missing_key">Add your Shotgun API key in Settings.</string>
+    <string name="session_read_aloud_error_unauthorized">The Shotgun key was rejected or lacks TTS scopes.</string>
+    <string name="session_read_aloud_error_rate_limited">Speech is rate limited. Try again shortly.</string>
+    <string name="session_read_aloud_error_unavailable">The speech service is unavailable.</string>
+    <string name="session_read_aloud_error_invalid_response">The speech service returned an unexpected response.</string>
+    <string name="session_read_aloud_error_playback">The audio couldn’t play.</string>
     <string name="session_sending_message_description">Sending message</string>
     <string name="session_delivery_steer_label">Steer at the next step</string>
     <string name="session_delivery_queue_label">Queue after this response</string>

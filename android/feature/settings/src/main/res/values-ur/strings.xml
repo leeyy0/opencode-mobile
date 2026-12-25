@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">اپنا کیمرہ QR کوڈ کی طرف کریں</string>
     <string name="settings_pairing_paste_link">جوڑنے کا لنک چسپاں کریں</string>
     <string name="settings_pairing_computer_hint">اپنے کمپیوٹر پر OpenCode کی ترتیبات ← جوڑنا کھولیں، یا ٹرمینل میں %1$s چلائیں۔</string>
+    <string name="settings_read_aloud_key">Shotgun API کلید</string>
+    <string name="settings_read_aloud_key_placeholder">اپنی Shotgun کلید چسپاں کریں</string>
+    <string name="settings_read_aloud_voice">آواز</string>
+    <string name="settings_read_aloud_speed">رفتار</string>
+    <string name="settings_read_aloud_footer">مکمل شدہ جوابات خودکار طور پر Shotgun کے نارملائزر اور Azure Speech کے ذریعے پڑھے جاتے ہیں۔ اس کلید کو normalize اور Azure اسکوپ درکار ہیں۔</string>
 </resources>

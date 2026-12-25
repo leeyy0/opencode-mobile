@@ -329,4 +329,14 @@
     <string name="session_media_loading_earlier">กำลังโหลด…</string>
     <string name="session_media_earlier_failed">โหลดข้อความก่อนหน้าไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</string>
     <string name="session_media_earlier_nothing_new">ข้อความที่เพิ่งโหลดไม่มีอะไรใหม่ ข้อความก่อนหน้าอาจมีเพิ่มเติม</string>
+    <string name="session_read_aloud_preparing">กำลังเตรียมเสียงพูด…</string>
+    <string name="session_read_aloud_speaking">กำลังอ่านออกเสียง…</string>
+    <string name="session_read_aloud_stop">หยุดอ่านออกเสียง</string>
+    <string name="session_read_aloud_failed_title">อ่านคำตอบออกเสียงไม่ได้</string>
+    <string name="session_read_aloud_error_missing_key">เพิ่มคีย์ API Shotgun ของคุณในการตั้งค่า</string>
+    <string name="session_read_aloud_error_unauthorized">คีย์ Shotgun ถูกปฏิเสธหรือไม่มีสิทธิ์ TTS</string>
+    <string name="session_read_aloud_error_rate_limited">การแปลงเสียงถึงขีดจำกัดแล้ว ลองอีกครั้งในอีกสักครู่</string>
+    <string name="session_read_aloud_error_unavailable">บริการเสียงไม่พร้อมใช้งาน</string>
+    <string name="session_read_aloud_error_invalid_response">บริการเสียงส่งคำตอบที่ไม่คาดหมายมา</string>
+    <string name="session_read_aloud_error_playback">เล่นเสียงไม่ได้</string>
 </resources>

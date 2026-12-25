@@ -359,4 +359,14 @@
     <string name="session_media_loading_earlier">Načítání…</string>
     <string name="session_media_earlier_failed">Starší zprávy se nepodařilo načíst. Zkontrolujte připojení a zkuste to znovu.</string>
     <string name="session_media_earlier_nothing_new">Mezi právě načtenými zprávami není nic nového. Starší zprávy mohou obsahovat více.</string>
+    <string name="session_read_aloud_preparing">Příprava řeči…</string>
+    <string name="session_read_aloud_speaking">Předčítání…</string>
+    <string name="session_read_aloud_stop">Zastavit předčítání</string>
+    <string name="session_read_aloud_failed_title">Odpověď se nepodařilo předčíst</string>
+    <string name="session_read_aloud_error_missing_key">Přidejte svůj API klíč Shotgun v Nastavení.</string>
+    <string name="session_read_aloud_error_unauthorized">Klíč Shotgun byl odmítnut nebo postrádá oprávnění pro TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">Řeč má limit požadavků. Zkuste to znovu za chvíli.</string>
+    <string name="session_read_aloud_error_unavailable">Služba řeči není dostupná.</string>
+    <string name="session_read_aloud_error_invalid_response">Služba řeči vrátila neočekávanou odpověď.</string>
+    <string name="session_read_aloud_error_playback">Zvuk se nepodařilo přehrát.</string>
 </resources>

@@ -70,4 +70,5 @@
     <string name="core_this_device_name_tablet">tabletti</string>
     <string name="core_this_device_casual_name_phone">puhelin</string>
     <string name="core_this_device_casual_name_tablet">tabletti</string>
+    <string name="core_experiment_read_aloud_title">Lue ääneen</string>
 </resources>

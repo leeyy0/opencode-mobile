@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Laster…</string>
     <string name="session_media_earlier_failed">Kunne ikke laste inn tidligere meldinger. Sjekk tilkoblingen og prøv igjen.</string>
     <string name="session_media_earlier_nothing_new">Ingenting nytt her i meldingene som nettopp ble lastet inn. Tidligere meldinger kan ha mer.</string>
+    <string name="session_read_aloud_preparing">Forbereder tale…</string>
+    <string name="session_read_aloud_speaking">Leser opp…</string>
+    <string name="session_read_aloud_stop">Stopp lesing opp</string>
+    <string name="session_read_aloud_failed_title">Kunne ikke lese svaret opp</string>
+    <string name="session_read_aloud_error_missing_key">Legg til Shotgun API-nøkkelen din i Innstillinger.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun-nøkkelen ble avvist, eller den mangler TTS-tilganger.</string>
+    <string name="session_read_aloud_error_rate_limited">Tale er begrenset. Prøv igjen om litt.</string>
+    <string name="session_read_aloud_error_unavailable">Talestjenesten er ikke tilgjengelig.</string>
+    <string name="session_read_aloud_error_invalid_response">Talestjenesten ga et uventet svar.</string>
+    <string name="session_read_aloud_error_playback">Lyden kunne ikke spilles av.</string>
 </resources>

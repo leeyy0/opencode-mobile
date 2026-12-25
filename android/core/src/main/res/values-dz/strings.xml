@@ -69,4 +69,5 @@
     <string name="core_this_device_name_tablet">ཊེབ་ལེཊ</string>
     <string name="core_this_device_casual_name_phone">འགྲུལ་འཕྲིན</string>
     <string name="core_this_device_casual_name_tablet">ཊེབ་ལེཊ</string>
+    <string name="core_experiment_read_aloud_title">སྐད་ཐོག་ལས་ལྷག་ནི</string>
 </resources>

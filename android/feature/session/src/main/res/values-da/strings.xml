@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Indlæser…</string>
     <string name="session_media_earlier_failed">Kunne ikke indlæse tidligere beskeder. Tjek din forbindelse, og prøv igen.</string>
     <string name="session_media_earlier_nothing_new">Intet nyt her i de netop indlæste beskeder. Tidligere beskeder kan have mere.</string>
+    <string name="session_read_aloud_preparing">Forbereder tale…</string>
+    <string name="session_read_aloud_speaking">Læser op…</string>
+    <string name="session_read_aloud_stop">Stop med at læse op</string>
+    <string name="session_read_aloud_failed_title">Kunne ikke læse svaret op</string>
+    <string name="session_read_aloud_error_missing_key">Tilføj din Shotgun API-nøgle i Indstillinger.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun-nøglen blev afvist, eller den mangler TTS-omfang.</string>
+    <string name="session_read_aloud_error_rate_limited">Talen er begrænset. Prøv igen om lidt.</string>
+    <string name="session_read_aloud_error_unavailable">Talestjenesten er ikke tilgængelig.</string>
+    <string name="session_read_aloud_error_invalid_response">Talestjenesten returnerede et uventet svar.</string>
+    <string name="session_read_aloud_error_playback">Lyden kunne ikke afspilles.</string>
 </resources>

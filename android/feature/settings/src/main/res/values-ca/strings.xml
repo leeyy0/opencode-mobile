@@ -324,4 +324,9 @@
     <string name="settings_pairing_point_camera">Apunta la càmera al codi QR</string>
     <string name="settings_pairing_paste_link">Enganxa l\'enllaç d\'aparellament</string>
     <string name="settings_pairing_computer_hint">A l\'ordinador, obre Configuració → Aparellament d\'OpenCode, o executa %1$s en un terminal.</string>
+    <string name="settings_read_aloud_key">Tecla API de Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">Enganxa la tecla de Shotgun</string>
+    <string name="settings_read_aloud_voice">Veu</string>
+    <string name="settings_read_aloud_speed">Velocitat</string>
+    <string name="settings_read_aloud_footer">Llegeix les respostes completades automàticament amb el normalitzador del Shotgun i l\'Azure Speech. La tecla necessita els àmbits normalize i Azure.</string>
 </resources>

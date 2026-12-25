@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">පූරණය වෙමින්…</string>
     <string name="session_media_earlier_failed">පෙර පණිවිඩ පූරණය කිරීමට නොහැකි විය. ඔබේ සම්බන්ධතාවය පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
     <string name="session_media_earlier_nothing_new">දැන් පූරණය වූ පණිවිඩවල අලුත් දෙයක් නැත. පෙර පණිවිඩවල තවත් තිබිය හැක.</string>
+    <string name="session_read_aloud_preparing">කථනය සූදානම් වෙමින්…</string>
+    <string name="session_read_aloud_speaking">හඬින් කියවමින්…</string>
+    <string name="session_read_aloud_stop">හඬින් කියවීම නවත්වන්න</string>
+    <string name="session_read_aloud_failed_title">පිළිතුර හඬින් කියවීමට නොහැකි විය</string>
+    <string name="session_read_aloud_error_missing_key">සැකසීම්වල ඔබේ Shotgun API යතුර එක් කරන්න.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun යතුර ප්‍රතික්ෂේප විය හෝ TTS අවසර නැත.</string>
+    <string name="session_read_aloud_error_rate_limited">කථනයට ඉල්ලීම් සීමා කර ඇත. මොහොතකින් නැවත උත්සාහ කරන්න.</string>
+    <string name="session_read_aloud_error_unavailable">කථන සේවාව ලබාගත නොහැකියි.</string>
+    <string name="session_read_aloud_error_invalid_response">කථන සේවාව අනපේක්ෂිත ප්‍රතිචාරයක් ලැබුණා.</string>
+    <string name="session_read_aloud_error_playback">ශ්රව්ය වාදනය කළ නොහැකි විය.</string>
 </resources>

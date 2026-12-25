@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">Տեսախցիկն ուղղեք դեպի QR կոդը</string>
     <string name="settings_pairing_paste_link">Տեղադրել զուգակցման հղումը</string>
     <string name="settings_pairing_computer_hint">Համակարգչում բացեք OpenCode-ի Կարգավորումներ → Զուգակցում բաժինը կամ տերմինալում գործարկեք %1$s։</string>
+    <string name="settings_read_aloud_key">Shotgun API բանալի</string>
+    <string name="settings_read_aloud_key_placeholder">Տեղադրեք ձեր Shotgun բանալին</string>
+    <string name="settings_read_aloud_voice">Ձայն</string>
+    <string name="settings_read_aloud_speed">Արագություն</string>
+    <string name="settings_read_aloud_footer">Ավարտված պատասխանները կարդում է ավտոմատ՝ Shotgun-ի նորմալայզերի և Azure Speech-ի միջոցով։ Բանալին պահանջում է normalize և Azure իրավասությունները։</string>
 </resources>

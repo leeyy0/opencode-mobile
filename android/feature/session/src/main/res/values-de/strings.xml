@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Wird geladen…</string>
     <string name="session_media_earlier_failed">Frühere Nachrichten konnten nicht geladen werden. Prüfe deine Verbindung und versuche es erneut.</string>
     <string name="session_media_earlier_nothing_new">Unter den gerade geladenen Nachrichten ist nichts Neues. Frühere enthalten vielleicht mehr.</string>
+    <string name="session_read_aloud_preparing">Sprache wird vorbereitet…</string>
+    <string name="session_read_aloud_speaking">Wird vorgelesen…</string>
+    <string name="session_read_aloud_stop">Vorlesen stoppen</string>
+    <string name="session_read_aloud_failed_title">Antwort konnte nicht vorgelesen werden</string>
+    <string name="session_read_aloud_error_missing_key">Füge deinen Shotgun-API-Schlüssel in den Einstellungen hinzu.</string>
+    <string name="session_read_aloud_error_unauthorized">Der Shotgun-Schlüssel wurde abgelehnt oder hat keine TTS-Berechtigungen.</string>
+    <string name="session_read_aloud_error_rate_limited">Für Sprache gilt ein Ratenlimit. Versuche es in Kürze erneut.</string>
+    <string name="session_read_aloud_error_unavailable">Der Sprachdienst ist nicht verfügbar.</string>
+    <string name="session_read_aloud_error_invalid_response">Der Sprachdienst hat eine unerwartete Antwort zurückgegeben.</string>
+    <string name="session_read_aloud_error_playback">Das Audio konnte nicht abgespielt werden.</string>
 </resources>

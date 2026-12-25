@@ -70,4 +70,5 @@
     <string name="core_this_device_name_tablet">nettbrett</string>
     <string name="core_this_device_casual_name_phone">telefon</string>
     <string name="core_this_device_casual_name_tablet">nettbrett</string>
+    <string name="core_experiment_read_aloud_title">Les opp</string>
 </resources>

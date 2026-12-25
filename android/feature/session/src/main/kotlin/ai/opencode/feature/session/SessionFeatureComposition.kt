@@ -196,6 +196,16 @@ internal fun SessionFeature.composedBody(): Reducer<State, Action> {
                 val watched = watchdog(state)
                 Reduced(watched.state, Effect.merge(Effect.send(Action.RefreshRequested(RefreshReason.RunState)), watched.effect))
             }
+            .onChange({ it.isRunning }) { old, new, state -> onReadAloudRunningChanged(old, new, state) }
+            .onChange({ it.isInterrupting }) { old, new, state -> onReadAloudInterruptingChanged(old, new, state) }
+            .onChange({ it.callOwnsAudio }) { old, new, state -> onReadAloudAudioConflictChanged(old, new, state) }
+            .onChange({ it.hasLiveDictation || it.dictationHold != null }) { old, new, state ->
+                onReadAloudAudioConflictChanged(old, new, state)
+            }
+            .onChange({ it.watchesTranscript }) { old, new, state -> onReadAloudVisibilityChanged(old, new, state) }
+            .onChange({ it.taskIdentity to it.navigationID }) { old, new, state ->
+                if (old != new) onReadAloudTaskChanged(state) else Reduced(state)
+            }
             // The call mirrors whether the family is blocked on a native approval the call cannot settle.
             .onChange({ state ->
                 val voice = state.voice

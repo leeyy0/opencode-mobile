@@ -70,4 +70,5 @@
     <string name="core_this_device_name_tablet">таблет</string>
     <string name="core_this_device_casual_name_phone">телефон</string>
     <string name="core_this_device_casual_name_tablet">таблет</string>
+    <string name="core_experiment_read_aloud_title">Читај наглас</string>
 </resources>

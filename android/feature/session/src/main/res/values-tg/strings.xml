@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Бор карда мешавад…</string>
     <string name="session_media_earlier_failed">Паёмҳои қаблӣ бор нашуданд. Пайвастшавиро санҷед ва аз нав кӯшиш кунед.</string>
     <string name="session_media_earlier_nothing_new">Дар паёмҳои навбор чизи нав нест. Дар паёмҳои қаблӣ шояд бештар бошад.</string>
+    <string name="session_read_aloud_preparing">Омодасозии овоз…</string>
+    <string name="session_read_aloud_speaking">Баланд хондан…</string>
+    <string name="session_read_aloud_stop">Баланд хонданро қатъ кунед</string>
+    <string name="session_read_aloud_failed_title">Ҷавобро баланд хонда нашуд</string>
+    <string name="session_read_aloud_error_missing_key">API калиди Shotgun-ро дар Танзимотҳо илова кунед.</string>
+    <string name="session_read_aloud_error_unauthorized">Калиди Shotgun рад шуд ё барои TTS иҷозат надорад.</string>
+    <string name="session_read_aloud_error_rate_limited">Басомади овоз маҳдуд аст. Баъди каме аз нав кӯшиш кунед.</string>
+    <string name="session_read_aloud_error_unavailable">Хизматрасонии овоз дастрас нест.</string>
+    <string name="session_read_aloud_error_invalid_response">Хизматрасонии овоз ҷавоби ғайричашмдошт баргардонд.</string>
+    <string name="session_read_aloud_error_playback">Аудиоро пахш карда нашуд.</string>
 </resources>

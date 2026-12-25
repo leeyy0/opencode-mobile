@@ -314,4 +314,9 @@
     <string name="settings_pairing_point_camera">カメラをQRコードに向けてください</string>
     <string name="settings_pairing_paste_link">ペアリングリンクを貼り付け</string>
     <string name="settings_pairing_computer_hint">コンピューターでOpenCodeの設定 → ペアリングを開くか、ターミナルで%1$sを実行してください。</string>
+    <string name="settings_read_aloud_key">Shotgun APIキー</string>
+    <string name="settings_read_aloud_key_placeholder">Shotgunのキーを貼り付け</string>
+    <string name="settings_read_aloud_voice">声</string>
+    <string name="settings_read_aloud_speed">速度</string>
+    <string name="settings_read_aloud_footer">完了した返信をShotgunのノーマライザーとAzure Speechで自動的に読み上げます。キーにはnormalizeとAzureのスコープが必要です。</string>
 </resources>

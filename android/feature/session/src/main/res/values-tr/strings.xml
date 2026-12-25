@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Yükleniyor…</string>
     <string name="session_media_earlier_failed">Önceki mesajlar yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.</string>
     <string name="session_media_earlier_nothing_new">Yeni yüklenen mesajlarda yeni bir şey yok. Daha eskilerde olabilir.</string>
+    <string name="session_read_aloud_preparing">Konuşma hazırlanıyor…</string>
+    <string name="session_read_aloud_speaking">Sesli okunuyor…</string>
+    <string name="session_read_aloud_stop">Sesli okumayı durdur</string>
+    <string name="session_read_aloud_failed_title">Yanıt sesli okunamadı</string>
+    <string name="session_read_aloud_error_missing_key">Shotgun API anahtarınızı Ayarlar\'da ekleyin.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun anahtarı reddedildi veya TTS izinleri eksik.</string>
+    <string name="session_read_aloud_error_rate_limited">Konuşma hız sınırına takıldı. Kısa süre sonra tekrar deneyin.</string>
+    <string name="session_read_aloud_error_unavailable">Konuşma hizmeti mevcut değil.</string>
+    <string name="session_read_aloud_error_invalid_response">Konuşma hizmeti beklenmeyen bir yanıt döndürdü.</string>
+    <string name="session_read_aloud_error_playback">Ses oynatılamadı.</string>
 </resources>

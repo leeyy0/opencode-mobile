@@ -324,4 +324,9 @@
     <string name="settings_pairing_point_camera">Îndreaptă camera spre codul QR</string>
     <string name="settings_pairing_paste_link">Lipește linkul de asociere</string>
     <string name="settings_pairing_computer_hint">Pe computer, deschide Setări → Asociere în OpenCode sau rulează %1$s într-un terminal.</string>
+    <string name="settings_read_aloud_key">Cheie API Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">Lipește cheia ta Shotgun</string>
+    <string name="settings_read_aloud_voice">Voce</string>
+    <string name="settings_read_aloud_speed">Viteză</string>
+    <string name="settings_read_aloud_footer">Citește automat răspunsurile finalizate prin normalizatorul Shotgun și Azure Speech. Cheia are nevoie de scope-urile normalize și Azure.</string>
 </resources>

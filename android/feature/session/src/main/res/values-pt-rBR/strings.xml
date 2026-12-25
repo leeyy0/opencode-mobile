@@ -349,4 +349,14 @@
     <string name="session_media_loading_earlier">Carregando…</string>
     <string name="session_media_earlier_failed">Não foi possível carregar as mensagens anteriores. Verifique sua conexão e tente novamente.</string>
     <string name="session_media_earlier_nothing_new">Nada novo nas mensagens que acabaram de ser carregadas. As anteriores podem ter mais.</string>
+    <string name="session_read_aloud_preparing">Preparando a fala…</string>
+    <string name="session_read_aloud_speaking">Lendo em voz alta…</string>
+    <string name="session_read_aloud_stop">Parar leitura em voz alta</string>
+    <string name="session_read_aloud_failed_title">Não foi possível ler a resposta em voz alta</string>
+    <string name="session_read_aloud_error_missing_key">Adicione sua chave de API do Shotgun nas Configurações.</string>
+    <string name="session_read_aloud_error_unauthorized">A chave do Shotgun foi rejeitada ou não tem escopos de TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">A fala tem limite de requisições. Tente novamente em instantes.</string>
+    <string name="session_read_aloud_error_unavailable">O serviço de fala está indisponível.</string>
+    <string name="session_read_aloud_error_invalid_response">O serviço de fala retornou uma resposta inesperada.</string>
+    <string name="session_read_aloud_error_playback">Não foi possível reproduzir o áudio.</string>
 </resources>

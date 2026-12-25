@@ -89,6 +89,8 @@ fun ExperimentalSettingsView(store: SettingsStore, focus: ExperimentalFeature?) 
     fun header(group: ExperimentalGroup): String? = if (group.features.size > 1) group.title else null
 
     val allFooter = stringResource(R.string.settings_experimental_all_footer)
+    val readAloudOn = ExperimentalFeature.readAloud.isActive(enabled.getValue(ExperimentalFeature.readAloud))
+    val readAloudFooter = stringResource(R.string.settings_read_aloud_footer)
 
     SettingsPageScaffold(title = stringResource(R.string.settings_experimental_title), store = store, listState = listState) {
         settingsSection(
@@ -118,8 +120,16 @@ fun ExperimentalSettingsView(store: SettingsStore, focus: ExperimentalFeature?) 
                 SoundEffectsSettingsRows(send)
             }
         }
-        settingsSection(key = ExperimentalGroup.transcript, header = header(ExperimentalGroup.transcript)) {
+        settingsSection(
+            key = ExperimentalGroup.transcript,
+            header = header(ExperimentalGroup.transcript),
+            footer = if (readAloudOn) footerText(readAloudFooter) else null,
+        ) {
             toggles(ExperimentalGroup.transcript, leadingDivider = false)
+            if (readAloudOn) {
+                SettingsDivider(inset = true)
+                ReadAloudSettingsRows(send)
+            }
         }
     }
 }

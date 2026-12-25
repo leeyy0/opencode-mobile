@@ -314,4 +314,9 @@
     <string name="settings_pairing_point_camera">将相机对准二维码</string>
     <string name="settings_pairing_paste_link">粘贴配对链接</string>
     <string name="settings_pairing_computer_hint">在电脑上打开 OpenCode 的设置 → 配对，或在终端中运行 %1$s。</string>
+    <string name="settings_read_aloud_key">Shotgun API 密钥</string>
+    <string name="settings_read_aloud_key_placeholder">粘贴你的 Shotgun 密钥</string>
+    <string name="settings_read_aloud_voice">语音</string>
+    <string name="settings_read_aloud_speed">速度</string>
+    <string name="settings_read_aloud_footer">通过 Shotgun 的 normalizer 和 Azure Speech 自动朗读已完成的回复。该密钥需要 normalize 和 Azure 权限范围。</string>
 </resources>

@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">Kamerany QR koduna gönükdiriň</string>
     <string name="settings_pairing_paste_link">Jübütleşdiriş baglanyşygyny goý</string>
     <string name="settings_pairing_computer_hint">Kompýuteriňizde OpenCode programmasynyň Sazlamalar → Jübütleşdiriş bölümini açyň ýa-da terminalda %1$s işlediň.</string>
+    <string name="settings_read_aloud_key">Shotgun API açary</string>
+    <string name="settings_read_aloud_key_placeholder">Shotgun açaryňyzy goýuň</string>
+    <string name="settings_read_aloud_voice">Ses</string>
+    <string name="settings_read_aloud_speed">Tizlik</string>
+    <string name="settings_read_aloud_footer">Tamamlanan jogaplary Shotgun normalizatory we Azure Speech arkaly awtomatik okaýar. Açarda normalize we Azure ugurlary gerek.</string>
 </resources>

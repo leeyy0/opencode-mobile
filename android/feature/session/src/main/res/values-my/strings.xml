@@ -329,4 +329,14 @@
     <string name="session_media_loading_earlier">တင်နေသည်…</string>
     <string name="session_media_earlier_failed">အစောပိုင်း မက်ဆေ့ဂျ်များကို မဖွင့်နိုင်ပါ။ သင့်ချိတ်ဆက်မှုကို စစ်ပြီး ပြန်ကြိုးစားပါ။</string>
     <string name="session_media_earlier_nothing_new">ယခုလေးတင် ဖွင့်ထားသော မက်ဆေ့ဂျ်များတွင် အသစ်ဘာမှ မရှိပါ။ ပိုစောသော မက်ဆေ့ဂျ်များတွင် ရှိနိုင်ပါသည်။</string>
+    <string name="session_read_aloud_preparing">အသံပြင်ဆင်နေသည်…</string>
+    <string name="session_read_aloud_speaking">အသံဖြင့် ဖတ်နေသည်…</string>
+    <string name="session_read_aloud_stop">အသံဖြင့် ဖတ်ခြင်းကို ရပ်ပါ</string>
+    <string name="session_read_aloud_failed_title">ပြန်စာကို အသံဖြင့် မဖတ်နိုင်ပါ</string>
+    <string name="session_read_aloud_error_missing_key">ဆက်တင်များတွင် သင့် Shotgun API သော့ကို ထည့်ပါ။</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun သော့ကို ပယ်ချလိုက်သည် သို့မဟုတ် TTS အခွင့်အရေး မရှိပါ။</string>
+    <string name="session_read_aloud_error_rate_limited">အသံထုတ်လုပ်မှုနှုန်း ကန့်သတ်ခံရသည်။ ခဏကြာလျှင် ပြန်ကြိုးစားပါ။</string>
+    <string name="session_read_aloud_error_unavailable">အသံဝန်ဆောင်မှု မရရှိနိုင်ပါ။</string>
+    <string name="session_read_aloud_error_invalid_response">အသံဝန်ဆောင်မှုမှ မမျှော်လင့်ထားသော တုံ့ပြန်မှု ပြန်လာသည်။</string>
+    <string name="session_read_aloud_error_playback">အသံကို ဖွင့်၍ မရပါ။</string>
 </resources>

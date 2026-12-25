@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Се вчитува…</string>
     <string name="session_media_earlier_failed">Претходните пораки не се вчитаа. Провери ја врската и обиди се повторно.</string>
     <string name="session_media_earlier_nothing_new">Нема ништо ново во штотуку вчитаните пораки. Претходните може да имаат повеќе.</string>
+    <string name="session_read_aloud_preparing">Се подготвува говорот…</string>
+    <string name="session_read_aloud_speaking">Чита наглас…</string>
+    <string name="session_read_aloud_stop">Запри го читањето наглас</string>
+    <string name="session_read_aloud_failed_title">Не успеа читањето наглас на одговорот</string>
+    <string name="session_read_aloud_error_missing_key">Додај го твојот клуч API за Shotgun во Поставки.</string>
+    <string name="session_read_aloud_error_unauthorized">Клучот за Shotgun е одбиен или нема TTS опсези.</string>
+    <string name="session_read_aloud_error_rate_limited">Барањата за говор се ограничени. Обиди се повторно наскоро.</string>
+    <string name="session_read_aloud_error_unavailable">Услугата за говор е недостапна.</string>
+    <string name="session_read_aloud_error_invalid_response">Услугата за говор врати неочекуван одговор.</string>
+    <string name="session_read_aloud_error_playback">Аудио не можеше да се пушти.</string>
 </resources>

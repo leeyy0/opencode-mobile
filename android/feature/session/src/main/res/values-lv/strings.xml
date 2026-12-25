@@ -349,4 +349,14 @@
     <string name="session_media_loading_earlier">Notiek ielāde…</string>
     <string name="session_media_earlier_failed">Neizdevās ielādēt iepriekšējās ziņas. Pārbaudi savienojumu un mēģini vēlreiz.</string>
     <string name="session_media_earlier_nothing_new">Tikko ielādētajās ziņās nekā jauna nav. Iepriekšējās var saturēt vairāk.</string>
+    <string name="session_read_aloud_preparing">Sagatavo runu…</string>
+    <string name="session_read_aloud_speaking">Lasīt skaļi…</string>
+    <string name="session_read_aloud_stop">Apturēt skaļi lasīšanu</string>
+    <string name="session_read_aloud_failed_title">Neizdevās nolasīt atbildi skaļi</string>
+    <string name="session_read_aloud_error_missing_key">Pievieno savu Shotgun API atslēgu iestatījumos.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun atslēga tika noraidīta vai tai trūkst TTS atļauju.</string>
+    <string name="session_read_aloud_error_rate_limited">Runai ir pieprasījumu biežuma limits. Mēģināt vēlreiz pēc brīža.</string>
+    <string name="session_read_aloud_error_unavailable">Runas pakalpojums nav pieejams.</string>
+    <string name="session_read_aloud_error_invalid_response">Runas pakalpojums atgrieza negaidītu atbildi.</string>
+    <string name="session_read_aloud_error_playback">Audio neizdevās atskaņot.</string>
 </resources>

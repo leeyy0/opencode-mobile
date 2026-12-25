@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">Drejto kamerën nga kodi QR</string>
     <string name="settings_pairing_paste_link">Ngjit lidhjen e çiftimit</string>
     <string name="settings_pairing_computer_hint">Në kompjuterin tënd, hap Cilësimet → Çiftimi në OpenCode, ose ekzekuto %1$s në një terminal.</string>
+    <string name="settings_read_aloud_key">Tasti API i Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">Ngjit tastin tënd Shotgun</string>
+    <string name="settings_read_aloud_voice">Zëri</string>
+    <string name="settings_read_aloud_speed">Shpejtësia</string>
+    <string name="settings_read_aloud_footer">Lexon automatikisht përgjigjet e përfunduara përmes normalizuesit të Shotgun dhe Azure Speech. Tasti i duhen drejtimet normalize dhe Azure.</string>
 </resources>

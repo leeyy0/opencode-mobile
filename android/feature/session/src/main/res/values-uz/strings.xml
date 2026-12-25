@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Yuklanmoqda…</string>
     <string name="session_media_earlier_failed">Oldingi xabarlarni yuklab bo‘lmadi. Ulanishni tekshirib, qayta urinib ko‘ring.</string>
     <string name="session_media_earlier_nothing_new">Hozir yuklangan xabarlarda yangilik yo‘q. Oldingilarida bo‘lishi mumkin.</string>
+    <string name="session_read_aloud_preparing">Nutq tayyorlanmoqda…</string>
+    <string name="session_read_aloud_speaking">Ovozli o\'qilmoqda…</string>
+    <string name="session_read_aloud_stop">Ovozli o\'qishni to\'xtatish</string>
+    <string name="session_read_aloud_failed_title">Javobni ovozli o\'qib bo\'lmadi</string>
+    <string name="session_read_aloud_error_missing_key">Sozlamalarda Shotgun API kalitini qo\'shing.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun kaliti rad etildi yoki TTS huquqlari yetishmayapti.</string>
+    <string name="session_read_aloud_error_rate_limited">Nutq so\'rovlar limiti oshdi. Ozroqdan qayta urinib ko\'ring.</string>
+    <string name="session_read_aloud_error_unavailable">Nutq xizmati mavjud emas.</string>
+    <string name="session_read_aloud_error_invalid_response">Nutq xizmati kutilmagan javob qaytardi.</string>
+    <string name="session_read_aloud_error_playback">Audioni ijro etib bo\'lmadi.</string>
 </resources>

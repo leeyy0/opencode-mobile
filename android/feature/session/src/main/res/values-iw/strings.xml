@@ -349,4 +349,14 @@
     <string name="session_media_loading_earlier">טוען…</string>
     <string name="session_media_earlier_failed">לא ניתן לטעון הודעות קודמות. בדוק את החיבור ונסה שוב.</string>
     <string name="session_media_earlier_nothing_new">אין כאן שום דבר חדש בהודעות שנטענו כרגע. ייתכן שיש עוד בהודעות קודמות.</string>
+    <string name="session_read_aloud_preparing">מכין דיבור…</string>
+    <string name="session_read_aloud_speaking">מקריא בקול…</string>
+    <string name="session_read_aloud_stop">עצור הקראה בקול</string>
+    <string name="session_read_aloud_failed_title">לא ניתן להקריא את התגובה</string>
+    <string name="session_read_aloud_error_missing_key">הוסף את מפתח ה-API של Shotgun בהגדרות.</string>
+    <string name="session_read_aloud_error_unauthorized">מפתח ה Shotgun נדחה או שאין לו הרשאות TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">יש מגבלת קצב על הדיבור. נסה שוב בעוד רגע.</string>
+    <string name="session_read_aloud_error_unavailable">שירות הדיבור אינו זמין.</string>
+    <string name="session_read_aloud_error_invalid_response">שירות הדיבור החזיר תגובה לא צפויה.</string>
+    <string name="session_read_aloud_error_playback">לא ניתן היה להפעיל את האודיו.</string>
 </resources>

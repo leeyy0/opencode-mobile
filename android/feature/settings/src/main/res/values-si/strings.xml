@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">කැමරාව QR කේතය වෙත යොමු කරන්න</string>
     <string name="settings_pairing_paste_link">යුගල කිරීමේ සබැඳිය අලවන්න</string>
     <string name="settings_pairing_computer_hint">ඔබේ පරිගණකයේ OpenCode හි සැකසීම් → යුගල කිරීම විවෘත කරන්න, නැතහොත් පර්යන්තයක %1$s ධාවනය කරන්න.</string>
+    <string name="settings_read_aloud_key">Shotgun API යතුර</string>
+    <string name="settings_read_aloud_key_placeholder">ඔබේ Shotgun යතුර අලවන්න</string>
+    <string name="settings_read_aloud_voice">හඬ</string>
+    <string name="settings_read_aloud_speed">වේගය</string>
+    <string name="settings_read_aloud_footer">සම්පූර්ණ පිළිතුරු Shotgun හි normalizer සහ Azure Speech හරහා ස්වයංක්‍රීයව හඬින් කියවයි. එම යතුරට normalize සහ Azure ක්ෂේත්‍ර අවශ්‍යයි.</string>
 </resources>

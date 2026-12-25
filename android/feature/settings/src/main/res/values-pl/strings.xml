@@ -329,4 +329,9 @@
     <string name="settings_pairing_point_camera">Skieruj aparat na kod QR</string>
     <string name="settings_pairing_paste_link">Wklej link parowania</string>
     <string name="settings_pairing_computer_hint">Na komputerze otwórz Ustawienia → Parowanie w OpenCode lub uruchom %1$s w terminalu.</string>
+    <string name="settings_read_aloud_key">Klucz API Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">Wklej klucz Shotgun</string>
+    <string name="settings_read_aloud_voice">Głos</string>
+    <string name="settings_read_aloud_speed">Szybkość</string>
+    <string name="settings_read_aloud_footer">Czyta ukończone odpowiedzi automatycznie przez normalizator Shotgun i Azure Speech. Klucz wymaga zakresów normalize i Azure.</string>
 </resources>

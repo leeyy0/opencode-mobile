@@ -48,6 +48,8 @@ import ai.opencode.feature.composer.SharedLocation
 import ai.opencode.feature.composer.LocationClientError
 import ai.opencode.feature.media.UniversalLinkClient
 import ai.opencode.feature.voice.LiveSocketWarmerClient
+import ai.opencode.feature.voice.ReadAloudClient
+import ai.opencode.feature.voice.ReadAloudFailure
 import ai.opencode.feature.voice.VoiceFeature
 import ai.opencode.feature.voice.VoiceServerChoice
 import ai.opencode.feature.voice.ServerVoiceProvider
@@ -211,6 +213,8 @@ class SessionFeature : Reducer<SessionFeature.State, SessionFeature.Action> {
         /** The Working line's run, for its orb and finale; purely visual. */
         val workingRun: WorkingRun = WorkingRun(),
         val dictation: DictationFeature.State = DictationFeature.State(),
+        /** A finished reply being read aloud, and the reply already handled. */
+        val readAloud: ReadAloudState = ReadAloudState(),
         /** The scene is active. */
         val isSceneActive: Boolean = true,
         /** Home swapped this detail in place under a live call or recording. */
@@ -602,6 +606,10 @@ class SessionFeature : Reducer<SessionFeature.State, SessionFeature.Action> {
         data class CopyTextTapped(val text: String) : Action
         /** Selected text in an assistant reply quoted into the composer draft. */
         data class QuoteTextTapped(val text: String) : Action
+        data class ReadAloudChunkStarted(val generation: Int, val index: Int, val total: Int) : Action
+        data class ReadAloudFinished(val generation: Int) : Action
+        data class ReadAloudFailed(val generation: Int, val failure: ReadAloudFailure) : Action
+        data object ReadAloudStopTapped : Action
         data object VoiceExitFinished : Action
         data class Voice(val action: PresentationAction<VoiceFeature.Action>) : Action
         data class Browser(val action: BrowserFeature.Action) : Action
@@ -1009,6 +1017,7 @@ class SessionFeature : Reducer<SessionFeature.State, SessionFeature.Action> {
         data object ResyncMinimum : CancelID
         data object VoiceExit : CancelID
         data object VoiceViewing : CancelID
+        data object ReadAloud : CancelID
         data object AutocompleteCatalog : CancelID
         data object AutocompleteCommands : CancelID
         data object AutocompleteFiles : CancelID
@@ -1045,6 +1054,7 @@ class SessionFeature : Reducer<SessionFeature.State, SessionFeature.Action> {
             SessionFeature::reducePendingInputs,
             SessionFeature::reduceSending,
             SessionFeature::reduceDictation,
+            SessionFeature::reduceReadAloud,
             SessionFeature::reduceRunLifecycle,
             SessionFeature::reduceModelsAndFamily,
             SessionFeature::reduceBrowserAndBackgroundWork,
@@ -1074,6 +1084,7 @@ class SessionFeature : Reducer<SessionFeature.State, SessionFeature.Action> {
     internal val fileChecks by Dependency(AgentFileChecks)
     internal val sceneWindow by Dependency(SceneWindowClient)
     internal val dictation by Dependency(DictationClient)
+    internal val readAloudClient by Dependency(ReadAloudClient)
     internal val date by Dependency(DateClient)
     internal val pageReader by Dependency(PageReaderClient)
     internal val networkPath by Dependency(NetworkPathClient)

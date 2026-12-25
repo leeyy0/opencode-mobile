@@ -70,4 +70,5 @@
     <string name="core_this_device_name_tablet">ታብሌት</string>
     <string name="core_this_device_casual_name_phone">ስልክ</string>
     <string name="core_this_device_casual_name_tablet">ታብሌት</string>
+    <string name="core_experiment_read_aloud_title">በድምጽ አንብብ</string>
 </resources>

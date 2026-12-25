@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">Richt je camera op de QR-code</string>
     <string name="settings_pairing_paste_link">Koppellink plakken</string>
     <string name="settings_pairing_computer_hint">Open op je computer Instellingen → Koppelen in OpenCode, of voer %1$s uit in een terminal.</string>
+    <string name="settings_read_aloud_key">Shotgun API-sleutel</string>
+    <string name="settings_read_aloud_key_placeholder">Plak je Shotgun-sleutel</string>
+    <string name="settings_read_aloud_voice">Stem</string>
+    <string name="settings_read_aloud_speed">Snelheid</string>
+    <string name="settings_read_aloud_footer">Leest voltooide reacties automatisch via de normalizer van Shotgun en Azure Speech. De sleutel heeft de normalize- en Azure-scopes nodig.</string>
 </resources>

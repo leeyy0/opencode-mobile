@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">Rikta kameran mot QR-koden</string>
     <string name="settings_pairing_paste_link">Klistra in parkopplingslänk</string>
     <string name="settings_pairing_computer_hint">Öppna Inställningar → Parkoppling i OpenCode på datorn, eller kör %1$s i en terminal.</string>
+    <string name="settings_read_aloud_key">Shotgun API-nyckel</string>
+    <string name="settings_read_aloud_key_placeholder">Klistra in din Shotgun-nyckel</string>
+    <string name="settings_read_aloud_voice">Röst</string>
+    <string name="settings_read_aloud_speed">Hastighet</string>
+    <string name="settings_read_aloud_footer">Läser upp slutförda svar automatiskt via Shotguns normalizer och Azure Speech. Nyckeln behöver behörigheterna normalize och Azure.</string>
 </resources>

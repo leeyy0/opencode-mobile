@@ -314,4 +314,9 @@
     <string name="settings_pairing_point_camera">པར་ཆས་ QR གསང་གྲངས་ལུ་གཏད།</string>
     <string name="settings_pairing_paste_link">ཆ་སྒྲིག་འབྲེལ་མཐུད་སྦྱར།</string>
     <string name="settings_pairing_computer_hint">ཁྱོད་ཀྱི་གློག་རིག་གུ་ OpenCode གི་སྒྲིག་སྟངས་ → ཆ་སྒྲིག་ ཁ་ཕྱེ། ཡང་ན་ ཊར་མི་ནཱལ་ནང་ %1$s གཡོག་བཀོལ།</string>
+    <string name="settings_read_aloud_key">Shotgun APIལྡེ་མིག།</string>
+    <string name="settings_read_aloud_key_placeholder">ཁྱོད་ཀྱི་ Shotgun ལྡེ་མིག་སྦྱར།</string>
+    <string name="settings_read_aloud_voice">སྐད།</string>
+    <string name="settings_read_aloud_speed">མགྱོགས་ཚད།</string>
+    <string name="settings_read_aloud_footer">ལཱ་ཚར་ཡོད་པའི་ལན་ཚུ་འདི་ Shotgun གི་ normalizer དང་ Azure Speech གང་བའི་ཐོག་ལས་རང་བཞིན་གྱིས་ལྷགཝ་ཨིན། ལྡེ་མིག་འདི་ normalize དང་ Azure གི་ scope དགོཝ་ཨིན།</string>
 </resources>

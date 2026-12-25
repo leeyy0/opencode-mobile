@@ -329,4 +329,14 @@
     <string name="session_media_loading_earlier">Đang tải…</string>
     <string name="session_media_earlier_failed">Không thể tải các tin nhắn trước đó. Hãy kiểm tra kết nối và thử lại.</string>
     <string name="session_media_earlier_nothing_new">Không có gì mới trong các tin nhắn vừa tải. Các tin nhắn trước đó có thể còn nhiều nội dung hơn.</string>
+    <string name="session_read_aloud_preparing">Đang chuẩn bị giọng nói…</string>
+    <string name="session_read_aloud_speaking">Đang đọc to…</string>
+    <string name="session_read_aloud_stop">Dừng đọc to</string>
+    <string name="session_read_aloud_failed_title">Không thể đọc to phản hồi</string>
+    <string name="session_read_aloud_error_missing_key">Thêm khóa API Shotgun của bạn trong Cài đặt.</string>
+    <string name="session_read_aloud_error_unauthorized">Khóa Shotgun bị từ chối hoặc thiếu quyền TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">Giọng nói bị giới hạn tốc độ. Thử lại sau ít phút.</string>
+    <string name="session_read_aloud_error_unavailable">Dịch vụ giọng nói không có sẵn.</string>
+    <string name="session_read_aloud_error_invalid_response">Dịch vụ giọng nói trả về phản hồi không mong đợi.</string>
+    <string name="session_read_aloud_error_playback">Không phát được âm thanh.</string>
 </resources>

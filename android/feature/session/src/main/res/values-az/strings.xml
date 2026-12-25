@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Yüklənir…</string>
     <string name="session_media_earlier_failed">Əvvəlki mesajları yükləmək mümkün olmadı. Əlaqənizi yoxlayın və yenidən cəhd edin.</string>
     <string name="session_media_earlier_nothing_new">İndicə yüklənən mesajlarda yeni heç nə yoxdur. Əvvəlkilərdə daha çox ola bilər.</string>
+    <string name="session_read_aloud_preparing">Səs hazırlanır…</string>
+    <string name="session_read_aloud_speaking">Səsli oxunur…</string>
+    <string name="session_read_aloud_stop">Səsli oxunu dayandır</string>
+    <string name="session_read_aloud_failed_title">Cavab səsli oxuna bilmədi</string>
+    <string name="session_read_aloud_error_missing_key">Shotgun API açarınızı Tənzimləmələrdə əlavə edin.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun açarı rədd edildi və ya TTS icazələri yoxdur.</string>
+    <string name="session_read_aloud_error_rate_limited">Nitq sorğu limiti aşıldı. Bir az sonra yenidən cəhd edin.</string>
+    <string name="session_read_aloud_error_unavailable">Nitq xidməti əlçatan deyil.</string>
+    <string name="session_read_aloud_error_invalid_response">Nitq xidməti gözlənilməyən cavab qaytardı.</string>
+    <string name="session_read_aloud_error_playback">Səsi oynatmaq mümkün olmadı.</string>
 </resources>

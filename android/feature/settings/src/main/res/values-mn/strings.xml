@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">Камераа QR код руу чиглүүлнэ үү</string>
     <string name="settings_pairing_paste_link">Хослуулах холбоосыг буулгах</string>
     <string name="settings_pairing_computer_hint">Компьютер дээрээ OpenCode-ийн Тохиргоо → Хослуулах хэсгийг нээх эсвэл терминалд %1$s ажиллуулна уу.</string>
+    <string name="settings_read_aloud_key">Shotgun API түлхүүр</string>
+    <string name="settings_read_aloud_key_placeholder">Shotgun түлхүүрээ буулгах</string>
+    <string name="settings_read_aloud_voice">Дуу хоолой</string>
+    <string name="settings_read_aloud_speed">Хурд</string>
+    <string name="settings_read_aloud_footer">Дууссан хариултуудыг Shotgun-ын нормализер ба Azure Speech-ээр автоматаар уншина. Түлхүүрд normalize ба Azure хамрах хүрээ хэрэгтэй.</string>
 </resources>

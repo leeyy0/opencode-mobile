@@ -314,4 +314,9 @@
     <string name="settings_pairing_point_camera">หันกล้องไปที่รหัส QR</string>
     <string name="settings_pairing_paste_link">วางลิงก์จับคู่</string>
     <string name="settings_pairing_computer_hint">บนคอมพิวเตอร์ เปิดการตั้งค่า → การจับคู่ใน OpenCode หรือเรียกใช้ %1$s ในเทอร์มินัล</string>
+    <string name="settings_read_aloud_key">คีย์ API Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">วางคีย์ Shotgun ของคุณ</string>
+    <string name="settings_read_aloud_voice">เสียง</string>
+    <string name="settings_read_aloud_speed">ความเร็ว</string>
+    <string name="settings_read_aloud_footer">อ่านคำตอบที่เสร็จแล้วอัตโนมัติผ่าน normalizer ของ Shotgun และ Azure Speech คีย์ต้องมี scope ของ normalize และ Azure</string>
 </resources>

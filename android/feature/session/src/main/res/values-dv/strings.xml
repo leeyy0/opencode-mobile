@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">ލޯޑްވަމުން…</string>
     <string name="session_media_earlier_failed">ކުރީގެ މެސެޖުތައް ލޯޑް ނުކުރެވުނު. ގުޅުން ޗެކްކޮށްފައި އަލުން ޖައްސަވާ.</string>
     <string name="session_media_earlier_nothing_new">ދެންމެ ލޯޑްކުރި މެސެޖުތަކުގައި އައު އެއްޗެއް ނެތް. ކުރީގެ މެސެޖުތަކުގައި އިތުރަށް ހުރެދާނެ.</string>
+    <string name="session_read_aloud_preparing">ބަސް ތައްޔާރުވަނީ…</string>
+    <string name="session_read_aloud_speaking">މަޖައްސައި ކިޔަނީ…</string>
+    <string name="session_read_aloud_stop">މަޖައްސައި ކިޔުން ހުއްޓާލާ</string>
+    <string name="session_read_aloud_failed_title">ޖަވާބު މަޖައްސައި ކިޔެން ނުކުރެވުނު</string>
+    <string name="session_read_aloud_error_missing_key">ސެޓިންގްސްގައި ތިބާގެ Shotgun API ކީ އިތުރުކުރާ.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun ކީ ރައްޖެ، ނުވަތަ TTS ސްކޯޕް ނެތް.</string>
+    <string name="session_read_aloud_error_rate_limited">ބަހަށް ރޭޓް ލިމިޓް ހަމަވެއްޖެ. ދެން އަލުން ޖައްސަވާ.</string>
+    <string name="session_read_aloud_error_unavailable">ބަސް ސާވިސް ލިބެން ނެތް.</string>
+    <string name="session_read_aloud_error_invalid_response">ބަސް ސާވިހުން ހީނުކުރެވޭ ޖަވާބެއް ލިބުނެވެ.</string>
+    <string name="session_read_aloud_error_playback">އޯޑިއޯ ޕްލޭ ނުކުރެވުނެވެ.</string>
 </resources>

@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Ачааж байна…</string>
     <string name="session_media_earlier_failed">Өмнөх мессежүүдийг ачаалж чадсангүй. Холболтоо шалгаад дахин оролдоно уу.</string>
     <string name="session_media_earlier_nothing_new">Дөнгөж ачаалсан мессежүүдэд шинэ зүйл алга. Үүнээс өмнөх мессежүүдэд байж магадгүй.</string>
+    <string name="session_read_aloud_preparing">Хэл яриаг бэлдэж байна…</string>
+    <string name="session_read_aloud_speaking">Дуугаар уншиж байна…</string>
+    <string name="session_read_aloud_stop">Дуугаар уншихыг зогсоох</string>
+    <string name="session_read_aloud_failed_title">Хариултыг дуугаар уншиж чадсангүй</string>
+    <string name="session_read_aloud_error_missing_key">Тохиргоонд Shotgun API түлхүүрээ нэмнэ үү.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun түлхүүрийг татгалзсан эсвэл TTS зөвшөөрөл дутуу байна.</string>
+    <string name="session_read_aloud_error_rate_limited">Хэл яриагийн хүсэлт хязгаарлагдсан. Удахгүй дахин оролдоно уу.</string>
+    <string name="session_read_aloud_error_unavailable">Хэл ярианы үйлчилгээ ашиглах боломжгүй.</string>
+    <string name="session_read_aloud_error_invalid_response">Хэл ярианы үйлчилгээ хүлээгээгүй хариулт буцаалаа.</string>
+    <string name="session_read_aloud_error_playback">Аудиог тоглуулж чадсангүй.</string>
 </resources>

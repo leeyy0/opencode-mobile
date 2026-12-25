@@ -324,4 +324,9 @@
     <string name="settings_pairing_point_camera">Pavērs kameru pret QR kodu</string>
     <string name="settings_pairing_paste_link">Ielīmēt savienošanas saiti</string>
     <string name="settings_pairing_computer_hint">Datorā atver OpenCode sadaļu Iestatījumi → Savienošana pārī vai terminālī palaid %1$s.</string>
+    <string name="settings_read_aloud_key">Shotgun API atslēga</string>
+    <string name="settings_read_aloud_key_placeholder">Ielīmēt savu Shotgun atslēgu</string>
+    <string name="settings_read_aloud_voice">Balss</string>
+    <string name="settings_read_aloud_speed">Ātrums</string>
+    <string name="settings_read_aloud_footer">Automātiski nolasījis pabeigtas atbilzes, izmantojot Shotgun normalizētāju un Azure Speech. Atslēgai vajadzīgas normalize un Azure apjoma tiesības.</string>
 </resources>

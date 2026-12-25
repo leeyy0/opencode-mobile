@@ -349,4 +349,14 @@
     <string name="session_media_loading_earlier">Se încarcă…</string>
     <string name="session_media_earlier_failed">Mesajele anterioare nu s-au putut încărca. Verifică conexiunea și încearcă din nou.</string>
     <string name="session_media_earlier_nothing_new">Nimic nou în mesajele tocmai încărcate. Cele anterioare ar putea avea mai mult.</string>
+    <string name="session_read_aloud_preparing">Se pregătește vocea…</string>
+    <string name="session_read_aloud_speaking">Se citește cu voce tare…</string>
+    <string name="session_read_aloud_stop">Oprește citirea cu voce tare</string>
+    <string name="session_read_aloud_failed_title">Nu s-a putut citi cu voce tare</string>
+    <string name="session_read_aloud_error_missing_key">Adaugă cheia ta API Shotgun în Setări.</string>
+    <string name="session_read_aloud_error_unauthorized">Cheia Shotgun a fost respinsă sau nu are permisiunile TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">Sinteza vocală are o limită de solicitări. Încearcă din nou în câteva momente.</string>
+    <string name="session_read_aloud_error_unavailable">Serviciul de sinteză vocală este indisponibil.</string>
+    <string name="session_read_aloud_error_invalid_response">Serviciul de sinteză vocală a returnat un răspuns neașteptat.</string>
+    <string name="session_read_aloud_error_playback">Sunetul nu a putut fi redat.</string>
 </resources>

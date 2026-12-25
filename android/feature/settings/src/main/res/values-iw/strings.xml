@@ -324,4 +324,9 @@
     <string name="settings_pairing_point_camera">כוון את המצלמה אל קוד ה-QR</string>
     <string name="settings_pairing_paste_link">הדבק קישור צימוד</string>
     <string name="settings_pairing_computer_hint">במחשב שלך, פתח את הגדרות ← צימוד ב-OpenCode, או הרץ %1$s במסוף.</string>
+    <string name="settings_read_aloud_key">מפתח API של Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">הדבק את מפתח Shotgun שלך</string>
+    <string name="settings_read_aloud_voice">קול</string>
+    <string name="settings_read_aloud_speed">מהירות</string>
+    <string name="settings_read_aloud_footer">מקריא אוטומטית תשובות שהושלמו דרך הנורמלייזר של Shotgun ו-Azure Speech. המפתח דורש את ההרשאות normalize ו-Azure.</string>
 </resources>

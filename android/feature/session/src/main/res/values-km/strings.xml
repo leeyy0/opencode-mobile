@@ -329,4 +329,14 @@
     <string name="session_media_loading_earlier">កំពុងផ្ទុក…</string>
     <string name="session_media_earlier_failed">មិនអាចផ្ទុកសារមុនៗបានទេ។ សូមពិនិត្យការតភ្ជាប់របស់អ្នក រួចព្យាយាមម្តងទៀត។</string>
     <string name="session_media_earlier_nothing_new">គ្មានអ្វីថ្មីក្នុងសារដែលទើបតែផ្ទុកនេះទេ។ សារមុនៗអាចមានច្រើនជាងនេះ។</string>
+    <string name="session_read_aloud_preparing">កំពុងរៀបចំសំឡេង…</string>
+    <string name="session_read_aloud_speaking">កំពុងអានឡើងសំឡេង…</string>
+    <string name="session_read_aloud_stop">ឈប់អានឡើងសំឡេង</string>
+    <string name="session_read_aloud_failed_title">មិនអាចអានការឆ្លើយតបឡើងសំឡេងបាន</string>
+    <string name="session_read_aloud_error_missing_key">បន្ថែមសោ API Shotgun របស់អ្នកក្នុងការកំណត់។</string>
+    <string name="session_read_aloud_error_unauthorized">សោ Shotgun ត្រូវបានបដិសេធម្មតា ឬគ្មានសិទ្ធិ TTS។</string>
+    <string name="session_read_aloud_error_rate_limited">សំឡេងបានដល់ដែនកំណត់អត្រា។ សាកព្យាយាមម្តងទៀតក្នុងពេលឆាប់ៗ។</string>
+    <string name="session_read_aloud_error_unavailable">សេវាកម្មសំឡេងមិនមាន។</string>
+    <string name="session_read_aloud_error_invalid_response">សេវាកម្មសំឡេងបានបង្ហត់ការឆ្លើយតបដែលមិនបានរំពឹងទុក។</string>
+    <string name="session_read_aloud_error_playback">មិនអាចចាក់សំឡេងបានទេ។</string>
 </resources>

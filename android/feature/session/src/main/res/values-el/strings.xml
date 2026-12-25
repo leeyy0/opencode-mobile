@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Φόρτωση…</string>
     <string name="session_media_earlier_failed">Αδυναμία φόρτωσης προηγούμενων μηνυμάτων. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.</string>
     <string name="session_media_earlier_nothing_new">Δεν υπάρχει κάτι νέο στα μηνύματα που μόλις φορτώθηκαν. Τα προηγούμενα μπορεί να έχουν περισσότερα.</string>
+    <string name="session_read_aloud_preparing">Προετοιμασία ομιλίας…</string>
+    <string name="session_read_aloud_speaking">Ανάγνωση σε φωνητικά…</string>
+    <string name="session_read_aloud_stop">Διακοπή ανάγνωσης σε φωνητικά</string>
+    <string name="session_read_aloud_failed_title">Αδυναμία ανάγνωσης απάντησης σε φωνητικά</string>
+    <string name="session_read_aloud_error_missing_key">Προσθέστε το API κλειδί Shotgun στις ρυθμίσεις.</string>
+    <string name="session_read_aloud_error_unauthorized">Το κλειδί Shotgun απορρίφθηκε ή δεν έχει δικαιώματα TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">Η ομιλία έχει όριο αιτημάτων. Δοκιμάστε ξανά σύντομα.</string>
+    <string name="session_read_aloud_error_unavailable">Η υπηρεσία ομιλίας δεν είναι διαθέσιμη.</string>
+    <string name="session_read_aloud_error_invalid_response">Η υπηρεσία ομιλίας επέστρεψε μη αναμενόμενη απάντηση.</string>
+    <string name="session_read_aloud_error_playback">Δεν ήταν δυνατή η αναπαραγωγή ήχου.</string>
 </resources>

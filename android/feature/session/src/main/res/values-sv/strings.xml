@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Laddar…</string>
     <string name="session_media_earlier_failed">Kunde inte ladda tidigare meddelanden. Kontrollera anslutningen och försök igen.</string>
     <string name="session_media_earlier_nothing_new">Inget nytt bland de meddelanden som just laddades. Tidigare meddelanden kan innehålla mer.</string>
+    <string name="session_read_aloud_preparing">Förbereder tal…</string>
+    <string name="session_read_aloud_speaking">Läser upp…</string>
+    <string name="session_read_aloud_stop">Stoppa uppläsning</string>
+    <string name="session_read_aloud_failed_title">Kunde inte läsa upp svaret</string>
+    <string name="session_read_aloud_error_missing_key">Lägg till din Shotgun API-nyckel i Inställningar.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun-nyckeln avvisades eller saknar TTS-behörigheter.</string>
+    <string name="session_read_aloud_error_rate_limited">Talet är hastighetsbegränsat. Försök igen om en stund.</string>
+    <string name="session_read_aloud_error_unavailable">Tjänsten för tal är inte tillgänglig.</string>
+    <string name="session_read_aloud_error_invalid_response">Tjänsten för tal gav ett oväntat svar.</string>
+    <string name="session_read_aloud_error_playback">Ljudet gick inte att spela upp.</string>
 </resources>

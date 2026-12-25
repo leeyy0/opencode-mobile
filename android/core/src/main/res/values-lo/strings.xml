@@ -69,4 +69,5 @@
     <string name="core_this_device_name_tablet">ແທັບເລັດ</string>
     <string name="core_this_device_casual_name_phone">ໂທລະສັບ</string>
     <string name="core_this_device_casual_name_tablet">ແທັບເລັດ</string>
+    <string name="core_experiment_read_aloud_title">ອ່ານສຽງອອກ</string>
 </resources>

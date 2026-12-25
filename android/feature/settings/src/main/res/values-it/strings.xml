@@ -324,4 +324,9 @@
     <string name="settings_pairing_point_camera">Inquadra il codice QR con la fotocamera</string>
     <string name="settings_pairing_paste_link">Incolla collegamento di associazione</string>
     <string name="settings_pairing_computer_hint">Sul computer, apri Impostazioni → Associazione di OpenCode, oppure esegui %1$s in un terminale.</string>
+    <string name="settings_read_aloud_key">Chiave API Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">Incolla la tua chiave Shotgun</string>
+    <string name="settings_read_aloud_voice">Voce</string>
+    <string name="settings_read_aloud_speed">Velocità</string>
+    <string name="settings_read_aloud_footer">Legge automaticamente le risposte completate tramite il normalizzatore di Shotgun e Azure Speech. La chiave richiede gli scope normalize e Azure.</string>
 </resources>

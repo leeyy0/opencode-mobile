@@ -314,4 +314,9 @@
     <string name="settings_pairing_point_camera">ເລັງກ້ອງໄປທີ່ QR code</string>
     <string name="settings_pairing_paste_link">ວາງລິ້ງຈັບຄູ່</string>
     <string name="settings_pairing_computer_hint">ໃນຄອມພິວເຕີ ເປີດການຕັ້ງຄ່າຂອງ OpenCode → ການຈັບຄູ່ ຫຼື ແລ່ນ %1$s ໃນສະຖານີ.</string>
+    <string name="settings_read_aloud_key">ລະຫັດ API Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">ວາງລະຫັດ Shotgun ຂອງເຈົ້າ</string>
+    <string name="settings_read_aloud_voice">ສຽງ</string>
+    <string name="settings_read_aloud_speed">ຄວາມໄວ</string>
+    <string name="settings_read_aloud_footer">ອ່ານຄຳຕອບທີ່ສຳເລັດແລ້ວອັດຕະໂນມັດຜ່ານ normalizer ຂອງ Shotgun ແລະ Azure Speech. ລະຫັດຕ້ອງມີ scope ຂອງ normalize ແລະ Azure.</string>
 </resources>

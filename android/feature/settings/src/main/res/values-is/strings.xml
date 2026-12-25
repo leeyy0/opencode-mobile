@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">Beindu myndavélinni að QR kóðanum</string>
     <string name="settings_pairing_paste_link">Líma pörunartengil</string>
     <string name="settings_pairing_computer_hint">Opnaðu Stillingar → Pörun í OpenCode á tölvunni þinni eða keyrðu %1$s í skel.</string>
+    <string name="settings_read_aloud_key">Shotgun API lykill</string>
+    <string name="settings_read_aloud_key_placeholder">Líma Shotgun-lykilinn þinn</string>
+    <string name="settings_read_aloud_voice">Rödd</string>
+    <string name="settings_read_aloud_speed">Hraði</string>
+    <string name="settings_read_aloud_footer">Lest lokin svör sjálfkrafa gegnum Shotgun normalizer og Azure Speech. Lykillinn þarf normalize- og Azure-heimildir.</string>
 </resources>

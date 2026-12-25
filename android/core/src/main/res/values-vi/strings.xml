@@ -69,4 +69,5 @@
     <string name="core_this_device_name_tablet">máy tính bảng</string>
     <string name="core_this_device_casual_name_phone">điện thoại</string>
     <string name="core_this_device_casual_name_tablet">máy tính bảng</string>
+    <string name="core_experiment_read_aloud_title">Đọc to</string>
 </resources>

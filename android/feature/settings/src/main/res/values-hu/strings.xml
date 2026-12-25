@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">Irányítsa a kamerát a QR-kódra</string>
     <string name="settings_pairing_paste_link">Párosítási link beillesztése</string>
     <string name="settings_pairing_computer_hint">A számítógépen nyissa meg az OpenCode Beállítások → Párosítás menüjét, vagy futtassa a terminálban: %1$s.</string>
+    <string name="settings_read_aloud_key">Shotgun API kulcs</string>
+    <string name="settings_read_aloud_key_placeholder">Illessze be a Shotgun-kulcsát</string>
+    <string name="settings_read_aloud_voice">Hang</string>
+    <string name="settings_read_aloud_speed">Sebesség</string>
+    <string name="settings_read_aloud_footer">A befejezett válaszokat automatikusan felolvassa a Shotgun normalizálóján és az Azure Speechen keresztül. A kulcsnak a normalize és Azure hatókörre kell jogosultnak lennie.</string>
 </resources>

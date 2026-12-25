@@ -329,4 +329,14 @@
     <string name="session_media_loading_earlier">読み込み中…</string>
     <string name="session_media_earlier_failed">以前のメッセージを読み込めませんでした。接続を確認して、もう一度お試しください。</string>
     <string name="session_media_earlier_nothing_new">読み込んだメッセージに新しい内容はありません。さらに以前のメッセージに続きがあるかもしれません。</string>
+    <string name="session_read_aloud_preparing">音声を準備中…</string>
+    <string name="session_read_aloud_speaking">読み上げ中…</string>
+    <string name="session_read_aloud_stop">読み上げを停止</string>
+    <string name="session_read_aloud_failed_title">返信を読み上げできませんでした</string>
+    <string name="session_read_aloud_error_missing_key">設定でShotgunのAPIキーを追加してください。</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgunのキーが拒否されたか、TTSのスコープがありません。</string>
+    <string name="session_read_aloud_error_rate_limited">音声合成がレート制限中です。少し待ってからもう一度試してください。</string>
+    <string name="session_read_aloud_error_unavailable">音声合成サービスは利用できません。</string>
+    <string name="session_read_aloud_error_invalid_response">音声合成サービスが予期しない応答を返しました。</string>
+    <string name="session_read_aloud_error_playback">音声を再生できませんでした。</string>
 </resources>

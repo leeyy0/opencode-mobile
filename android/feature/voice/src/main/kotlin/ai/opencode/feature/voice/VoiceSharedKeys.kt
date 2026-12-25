@@ -60,4 +60,10 @@ object VoiceSharedKeys {
         "voice-transcripts.json",
         emptyMap(),
     )
+
+    /** Settings › Experimental › Read Aloud: the Azure voice replies are read with. */
+    val readAloudVoice = SharedKey.appStorage("read-aloud-voice", ReadAloudVoice.default)
+
+    /** Settings › Experimental › Read Aloud: the playback speed. */
+    val readAloudSpeed = SharedKey.appStorage("read-aloud-speed", ReadAloudSpeed.default)
 }

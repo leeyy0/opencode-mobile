@@ -70,4 +70,5 @@
     <string name="core_this_device_name_tablet">تبلت</string>
     <string name="core_this_device_casual_name_phone">گوشی</string>
     <string name="core_this_device_casual_name_tablet">تبلت</string>
+    <string name="core_experiment_read_aloud_title">بلندخوانی</string>
 </resources>

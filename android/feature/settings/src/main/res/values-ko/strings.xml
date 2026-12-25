@@ -314,4 +314,9 @@
     <string name="settings_pairing_point_camera">카메라로 QR 코드를 비추세요</string>
     <string name="settings_pairing_paste_link">페어링 링크 붙여넣기</string>
     <string name="settings_pairing_computer_hint">컴퓨터에서 OpenCode의 설정 → 페어링을 열거나 터미널에서 %1$s 명령을 실행하세요.</string>
+    <string name="settings_read_aloud_key">Shotgun API 키</string>
+    <string name="settings_read_aloud_key_placeholder">Shotgun 키를 붙여넣으세요</string>
+    <string name="settings_read_aloud_voice">목소리</string>
+    <string name="settings_read_aloud_speed">속도</string>
+    <string name="settings_read_aloud_footer">완료된 응답을 Shotgun의 정규화와 Azure Speech로 자동으로 읽어줍니다. 키에 normalize와 Azure 스코프가 필요합니다.</string>
 </resources>

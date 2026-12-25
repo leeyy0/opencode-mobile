@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">Kamerani QR kodiga qarating</string>
     <string name="settings_pairing_paste_link">Juftlash havolasini joylashtirish</string>
     <string name="settings_pairing_computer_hint">Kompyuteringizda OpenCode ichida Sozlamalar → Juftlash bo‘limini oching yoki terminalda %1$s buyrug‘ini bajaring.</string>
+    <string name="settings_read_aloud_key">Shotgun API kaliti</string>
+    <string name="settings_read_aloud_key_placeholder">Shotgun kalitingizni joylashtiring</string>
+    <string name="settings_read_aloud_voice">Ovoz</string>
+    <string name="settings_read_aloud_speed">Tezlik</string>
+    <string name="settings_read_aloud_footer">Yaklangan javoblarni Shotgun normalizeri va Azure Speech orqali avtomatik o\'qiydi. Kalitda normalize va Azure scope\'lari kerak.</string>
 </resources>

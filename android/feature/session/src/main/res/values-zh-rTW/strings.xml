@@ -329,4 +329,14 @@
     <string name="session_media_loading_earlier">載入中…</string>
     <string name="session_media_earlier_failed">無法載入較早的訊息。請檢查連線後再試一次。</string>
     <string name="session_media_earlier_nothing_new">剛載入的訊息中沒有新內容，更早的訊息可能還有。</string>
+    <string name="session_read_aloud_preparing">正在準備語音…</string>
+    <string name="session_read_aloud_speaking">正在朗讀…</string>
+    <string name="session_read_aloud_stop">停止朗讀</string>
+    <string name="session_read_aloud_failed_title">無法朗讀回覆</string>
+    <string name="session_read_aloud_error_missing_key">請在設定中新增你的 Shotgun API 金鑰。</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun 金鑰被拒絕，或缺少 TTS 權限範圍。</string>
+    <string name="session_read_aloud_error_rate_limited">語音已達速率限制，請稍後再試。</string>
+    <string name="session_read_aloud_error_unavailable">語音服務無法使用。</string>
+    <string name="session_read_aloud_error_invalid_response">語音服務傳回了未預期的回覆。</string>
+    <string name="session_read_aloud_error_playback">無法播放音訊。</string>
 </resources>

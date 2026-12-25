@@ -69,4 +69,5 @@
     <string name="core_this_device_name_tablet">タブレット</string>
     <string name="core_this_device_casual_name_phone">スマホ</string>
     <string name="core_this_device_casual_name_tablet">タブレット</string>
+    <string name="core_experiment_read_aloud_title">読み上げ</string>
 </resources>

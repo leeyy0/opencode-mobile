@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Ýüklenýär…</string>
     <string name="session_media_earlier_failed">Öňki habarlary ýükläp bolmady. Baglanyşygyňyzy barlap, täzeden synanyşyň.</string>
     <string name="session_media_earlier_nothing_new">Täze ýüklenen habarlarda bu ýerde täzelik ýok. Has öňkülerde has köp zat bolmagy mümkin.</string>
+    <string name="session_read_aloud_preparing">Ses taýýarlanýar…</string>
+    <string name="session_read_aloud_speaking">Ses okalýar…</string>
+    <string name="session_read_aloud_stop">Sesi okap bermegi duruz</string>
+    <string name="session_read_aloud_failed_title">Jogaby sesli okap bolmady</string>
+    <string name="session_read_aloud_error_missing_key">Sazlamalarda Shotgun API açaryňyzy goşuň.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun açary ret edildi ýa-da TTS rugsatlary ýok.</string>
+    <string name="session_read_aloud_error_rate_limited">Ses talap çägine doldy. Az kiden täzeden synanyşyň.</string>
+    <string name="session_read_aloud_error_unavailable">Ses hyzmaty elýeterli däl.</string>
+    <string name="session_read_aloud_error_invalid_response">Ses hyzmaty garaşylmadyk jogap berdi.</string>
+    <string name="session_read_aloud_error_playback">Sesi aýtdyryp bolmady.</string>
 </resources>

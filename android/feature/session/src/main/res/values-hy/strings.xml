@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Բեռնվում է…</string>
     <string name="session_media_earlier_failed">Չհաջողվեց բեռնել նախորդ հաղորդագրությունները։ Ստուգեք կապը և կրկին փորձեք։</string>
     <string name="session_media_earlier_nothing_new">Հենց բեռնված հաղորդագրություններում նոր ոչինչ չկա։ Նախորդներում կարող է ավելին լինել։</string>
+    <string name="session_read_aloud_preparing">Խոսքը նախապատրաստվում է…</string>
+    <string name="session_read_aloud_speaking">Բարձրաձայն կարդում է…</string>
+    <string name="session_read_aloud_stop">Կանգնեցնել բարձրաձայն կարդալը</string>
+    <string name="session_read_aloud_failed_title">Չհաջողվեց բարձրաձայն կարդալ պատասխանը</string>
+    <string name="session_read_aloud_error_missing_key">Ավելացրեք ձեր Shotgun API բանալին կարգավորումներում։</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun-ի բանալին մերժվել է կամ չունի TTS իրավասություններ։</string>
+    <string name="session_read_aloud_error_rate_limited">Խոսքի սահմանաչափը սպառվել է։ Փորձեք կրկին մի քիչ հետո։</string>
+    <string name="session_read_aloud_error_unavailable">Խոսքի ծառայությունը հասանելի չէ։</string>
+    <string name="session_read_aloud_error_invalid_response">Խոսքի ծառայությունը տվեց անսպասելի պատասխան։</string>
+    <string name="session_read_aloud_error_playback">Ձայնը չհաջողվեց նվագարկել։</string>
 </resources>

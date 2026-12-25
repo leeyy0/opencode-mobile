@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">Po ngarkohet…</string>
     <string name="session_media_earlier_failed">Mesazhet e mëparshme nuk u ngarkuan dot. Kontrollo lidhjen dhe provo sërish.</string>
     <string name="session_media_earlier_nothing_new">Asgjë e re te mesazhet që sapo u ngarkuan. Të mëparshmet mund të kenë më shumë.</string>
+    <string name="session_read_aloud_preparing">Po përgatitet zëri…</string>
+    <string name="session_read_aloud_speaking">Po lexohet me zë…</string>
+    <string name="session_read_aloud_stop">Ndalo leximin me zë</string>
+    <string name="session_read_aloud_failed_title">Përgjigja nuk u lexua dot me zë</string>
+    <string name="session_read_aloud_error_missing_key">Shto tastin tënd Shotgun API te Cilësimet.</string>
+    <string name="session_read_aloud_error_unauthorized">Tasti Shotgun u refuzua ose s\'ka leje TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">Zëri ka kufi shpeshtësie. Provo sërish pas pak.</string>
+    <string name="session_read_aloud_error_unavailable">Shërbimi i zërit nuk disponohet.</string>
+    <string name="session_read_aloud_error_invalid_response">Shërbimi i zërit kthei një përgjigje të papritur.</string>
+    <string name="session_read_aloud_error_playback">Audio nuk u luajt dot.</string>
 </resources>

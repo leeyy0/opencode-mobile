@@ -339,4 +339,9 @@
     <string name="settings_pairing_point_camera">وجّه الكاميرا نحو رمز QR</string>
     <string name="settings_pairing_paste_link">لصق رابط الإقران</string>
     <string name="settings_pairing_computer_hint">على جهاز الكمبيوتر، افتح الإعدادات ← الإقران في OpenCode، أو شغّل %1$s في محطة طرفية.</string>
+    <string name="settings_read_aloud_key">مفتاح API لـ Shotgun</string>
+    <string name="settings_read_aloud_key_placeholder">الصق مفتاح Shotgun</string>
+    <string name="settings_read_aloud_voice">الصوت</string>
+    <string name="settings_read_aloud_speed">السرعة</string>
+    <string name="settings_read_aloud_footer">يقرأ الردود المكتملة تلقائيًا عبر مُطبّع Shotgun وAzure Speech. يحتاج المفتاح إلى نطاقَي normalize وAzure.</string>
 </resources>

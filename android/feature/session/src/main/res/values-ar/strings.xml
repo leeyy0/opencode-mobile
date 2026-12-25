@@ -379,4 +379,14 @@
     <string name="session_media_loading_earlier">جارٍ التحميل…</string>
     <string name="session_media_earlier_failed">تعذّر تحميل الرسائل السابقة. تحقّق من اتصالك وحاول مرة أخرى.</string>
     <string name="session_media_earlier_nothing_new">لا يوجد جديد هنا في الرسائل التي تم تحميلها للتو. قد تحتوي الرسائل الأقدم على المزيد.</string>
+    <string name="session_read_aloud_preparing">جارٍ تجهيز الصوت…</string>
+    <string name="session_read_aloud_speaking">جارٍ القراءة صوتيًا…</string>
+    <string name="session_read_aloud_stop">إيقاف القراءة الصوتية</string>
+    <string name="session_read_aloud_failed_title">تعذّرت قراءة الرد صوتيًا</string>
+    <string name="session_read_aloud_error_missing_key">أضف مفتاح API لـ Shotgun في الإعدادات.</string>
+    <string name="session_read_aloud_error_unauthorized">تم رفض مفتاح Shotgun أو تنقصه نطاقات TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">تم تجاوز حد طلبات الصوت. حاول مرة أخرى بعد قليل.</string>
+    <string name="session_read_aloud_error_unavailable">خدمة الصوت غير متاحة.</string>
+    <string name="session_read_aloud_error_invalid_response">أعادت خدمة الصوت استجابة غير متوقعة.</string>
+    <string name="session_read_aloud_error_playback">تعذّر تشغيل الصوت.</string>
 </resources>

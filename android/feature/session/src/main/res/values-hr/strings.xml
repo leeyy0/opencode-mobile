@@ -349,4 +349,14 @@
     <string name="session_media_loading_earlier">Učitavanje…</string>
     <string name="session_media_earlier_failed">Nije moguće učitati ranije poruke. Provjerite vezu i pokušajte ponovno.</string>
     <string name="session_media_earlier_nothing_new">U upravo učitanim porukama nema ničeg novog. Ranije poruke možda imaju više.</string>
+    <string name="session_read_aloud_preparing">Priprema govora…</string>
+    <string name="session_read_aloud_speaking">Čita naglas…</string>
+    <string name="session_read_aloud_stop">Zaustavi glasovno čitanje</string>
+    <string name="session_read_aloud_failed_title">Nije moguće glasovno pročitati odgovor</string>
+    <string name="session_read_aloud_error_missing_key">Dodajte svoj Shotgun API ključ u Postavkama.</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun ključ je odbijen ili nema TTS opsege.</string>
+    <string name="session_read_aloud_error_rate_limited">Govor je ograničen brojem zahtjeva. Pokušajte ponovno za trenutak.</string>
+    <string name="session_read_aloud_error_unavailable">Usluga govora nije dostupna.</string>
+    <string name="session_read_aloud_error_invalid_response">Usluga govora vratila je neočekivani odgovor.</string>
+    <string name="session_read_aloud_error_playback">Zvuk se nije mogao reproducirati.</string>
 </resources>

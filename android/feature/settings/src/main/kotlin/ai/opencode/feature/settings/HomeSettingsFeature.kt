@@ -26,6 +26,8 @@ import ai.opencode.core.ui.AppTheme
 import ai.opencode.core.ui.AppearanceColorScheme
 import ai.opencode.core.ui.ThemeSharedKeys
 import ai.opencode.feature.voice.CallVoice
+import ai.opencode.feature.voice.ReadAloudSpeed
+import ai.opencode.feature.voice.ReadAloudVoice
 import ai.opencode.feature.voice.ServerVoiceClient
 import ai.opencode.feature.voice.ServerVoiceProvider
 import ai.opencode.feature.voice.ServerVoiceSupport
@@ -81,6 +83,9 @@ class HomeSettingsFeature : Reducer<HomeSettingsFeature.State, HomeSettingsFeatu
         data class CallVoiceChanged(val voice: CallVoice) : Action
         data class OpenAIAPIKeyChanged(val key: String?) : Action
         data class XaiAPIKeyChanged(val key: String?) : Action
+        data class ReadAloudKeyChanged(val key: String?) : Action
+        data class ReadAloudVoiceChanged(val voice: ReadAloudVoice) : Action
+        data class ReadAloudSpeedChanged(val speed: ReadAloudSpeed) : Action
         data class VerifiedVoiceKeyFingerprintChanged(val fingerprint: String?) : Action
         data class AppThemeChanged(val theme: AppTheme) : Action
         data class AppearanceColorSchemeChanged(val scheme: AppearanceColorScheme) : Action
@@ -212,6 +217,9 @@ class HomeSettingsFeature : Reducer<HomeSettingsFeature.State, HomeSettingsFeatu
             is Action.CallVoiceChanged -> setShared(VoiceSharedKeys.callVoice, action.voice)
             is Action.OpenAIAPIKeyChanged -> setShared(SharedKeys.openAIAPIKey, action.key)
             is Action.XaiAPIKeyChanged -> setShared(SharedKeys.xaiAPIKey, action.key)
+            is Action.ReadAloudKeyChanged -> setShared(SharedKeys.shotgunAPIKey, action.key)
+            is Action.ReadAloudVoiceChanged -> setShared(VoiceSharedKeys.readAloudVoice, action.voice)
+            is Action.ReadAloudSpeedChanged -> setShared(VoiceSharedKeys.readAloudSpeed, action.speed)
             is Action.VerifiedVoiceKeyFingerprintChanged ->
                 setShared(SharedKeys.verifiedVoiceKeyFingerprint, action.fingerprint)
             is Action.AppThemeChanged ->

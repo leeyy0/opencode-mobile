@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">لوڈ ہو رہا ہے…</string>
     <string name="session_media_earlier_failed">پچھلے پیغامات لوڈ نہیں ہو سکے۔ اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
     <string name="session_media_earlier_nothing_new">ابھی لوڈ ہوئے پیغامات میں یہاں کچھ نیا نہیں ہے۔ پچھلے پیغامات میں مزید ہو سکتا ہے۔</string>
+    <string name="session_read_aloud_preparing">آواز کی تیاری ہو رہی ہے…</string>
+    <string name="session_read_aloud_speaking">بلند آواز میں پڑھا جا رہا ہے…</string>
+    <string name="session_read_aloud_stop">بلند آواز میں پڑھنا روکیں</string>
+    <string name="session_read_aloud_failed_title">جواب بلند آواز میں نہیں پڑھا جا سکا</string>
+    <string name="session_read_aloud_error_missing_key">اپنی Shotgun API کلید ترتیبات میں شامل کریں۔</string>
+    <string name="session_read_aloud_error_unauthorized">Shotgun کلید مسترد ہو گئی یا اس میں TTS کی اجازتیں نہیں ہیں۔</string>
+    <string name="session_read_aloud_error_rate_limited">آواز کی درخواستوں کی حد پوری ہو گئی۔ تھوڑی دیر بعد دوبارہ کوشش کریں۔</string>
+    <string name="session_read_aloud_error_unavailable">آواز کی سروس دستیاب نہیں ہے۔</string>
+    <string name="session_read_aloud_error_invalid_response">آواز کی سروس نے غیر متوقع جواب دیا۔</string>
+    <string name="session_read_aloud_error_playback">آڈیو نہیں چل سکی۔</string>
 </resources>

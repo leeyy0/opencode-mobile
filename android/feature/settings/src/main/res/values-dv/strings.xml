@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">QR ކޯޑަށް ކެމެރާ އަމާޒުކުރާ</string>
     <string name="settings_pairing_paste_link">ޕެއަރިންގ ލިންކް ޕޭސްޓް ކުރާ</string>
     <string name="settings_pairing_computer_hint">ކޮމްޕިއުޓަރުގައި OpenCode ގެ ސެޓިންގްސް ← ޕެއަރިންގ ހުޅުވާ، ނުވަތަ ޓާމިނަލްގައި %1$s ހިންގާ.</string>
+    <string name="settings_read_aloud_key">Shotgun API ކީ</string>
+    <string name="settings_read_aloud_key_placeholder">ތިބާގެ Shotgun ކީ ޕޭސްޓް ކުރާ</string>
+    <string name="settings_read_aloud_voice">އަޑު</string>
+    <string name="settings_read_aloud_speed">ސްޕީޑް</string>
+    <string name="settings_read_aloud_footer">ނިމިއްޖެ ޖަވާބުތައް Shotgun-ގެ normalizer އާއި Azure Speech މަގުން އޮޓޮމެޓިކުން ކިޔައިދެއެވެ. ކީއަށް normalize އާއި Azure scopes ބޭނުންވެއެވެ.</string>
 </resources>

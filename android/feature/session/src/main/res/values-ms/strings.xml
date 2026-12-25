@@ -329,4 +329,14 @@
     <string name="session_media_loading_earlier">Memuatkan…</string>
     <string name="session_media_earlier_failed">Tidak dapat memuatkan mesej terdahulu. Semak sambungan anda dan cuba lagi.</string>
     <string name="session_media_earlier_nothing_new">Tiada yang baharu dalam mesej yang baru dimuatkan. Mesej terdahulu mungkin ada lebih banyak.</string>
+    <string name="session_read_aloud_preparing">Menyediakan pertuturan…</string>
+    <string name="session_read_aloud_speaking">Membacakan…</string>
+    <string name="session_read_aloud_stop">Henti membacakan</string>
+    <string name="session_read_aloud_failed_title">Tidak dapat membacakan balasan</string>
+    <string name="session_read_aloud_error_missing_key">Tambah kunci API Shotgun anda dalam Tetapan.</string>
+    <string name="session_read_aloud_error_unauthorized">Kunci Shotgun ditolak atau tiada skop TTS.</string>
+    <string name="session_read_aloud_error_rate_limited">Pertuturan mencapai had kadar. Cuba lagi sebentar.</string>
+    <string name="session_read_aloud_error_unavailable">Perkhidmatan pertuturan tidak tersedia.</string>
+    <string name="session_read_aloud_error_invalid_response">Perkhidmatan pertuturan memberi respons yang tidak dijangka.</string>
+    <string name="session_read_aloud_error_playback">Audio tidak dapat dimainkan.</string>
 </resources>

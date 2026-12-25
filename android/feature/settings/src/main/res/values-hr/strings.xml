@@ -324,4 +324,9 @@
     <string name="settings_pairing_point_camera">Usmjerite kameru prema QR kodu</string>
     <string name="settings_pairing_paste_link">Zalijepi vezu za uparivanje</string>
     <string name="settings_pairing_computer_hint">Na računalu otvorite OpenCode → Postavke → Uparivanje ili pokrenite %1$s u terminalu.</string>
+    <string name="settings_read_aloud_key">Shotgun API ključ</string>
+    <string name="settings_read_aloud_key_placeholder">Zalijepi svoj Shotgun ključ</string>
+    <string name="settings_read_aloud_voice">Glas</string>
+    <string name="settings_read_aloud_speed">Brzina</string>
+    <string name="settings_read_aloud_footer">Dovršene odgovore automatski čita kroz Shotgunov normalizator i Azure Speech. Ključ treba opsege normalize i Azure.</string>
 </resources>

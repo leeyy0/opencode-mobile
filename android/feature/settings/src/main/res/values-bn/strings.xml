@@ -319,4 +319,9 @@
     <string name="settings_pairing_point_camera">ক্যামেরা QR কোডের দিকে ধরুন</string>
     <string name="settings_pairing_paste_link">পেয়ারিং লিঙ্ক পেস্ট করুন</string>
     <string name="settings_pairing_computer_hint">কম্পিউটারে OpenCode-এর সেটিংস → পেয়ারিং খুলুন, অথবা টার্মিনালে %1$s চালান।</string>
+    <string name="settings_read_aloud_key">Shotgun API কী</string>
+    <string name="settings_read_aloud_key_placeholder">আপনার Shotgun কী পেস্ট করুন</string>
+    <string name="settings_read_aloud_voice">কণ্ঠস্বর</string>
+    <string name="settings_read_aloud_speed">গতি</string>
+    <string name="settings_read_aloud_footer">সম্পন্ন জবাব স্বয়ংক্রিয়ভাবে Shotgun-এর নরমালাইজার ও Azure Speech দিয়ে পড়া হয়। কী-তে normalize ও Azure স্কোপ দরকার।</string>
 </resources>

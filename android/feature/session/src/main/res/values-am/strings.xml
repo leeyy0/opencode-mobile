@@ -339,4 +339,14 @@
     <string name="session_media_loading_earlier">በመጫን ላይ…</string>
     <string name="session_media_earlier_failed">የቀደሙ መልእክቶችን መጫን አልተቻለም። ግንኙነትዎን ይፈትሹና እንደገና ይሞክሩ።</string>
     <string name="session_media_earlier_nothing_new">አሁን በተጫኑት መልእክቶች ውስጥ አዲስ ነገር የለም። የቀደሙት ተጨማሪ ሊኖራቸው ይችላል።</string>
+    <string name="session_read_aloud_preparing">ንግግርን በመዘጋጀት ላይ…</string>
+    <string name="session_read_aloud_speaking">በድምጽ በማንበብ ላይ…</string>
+    <string name="session_read_aloud_stop">በድምጽ ማንበብ አቁም</string>
+    <string name="session_read_aloud_failed_title">ምላሹን በድምጽ ማንበብ አልተቻለም</string>
+    <string name="session_read_aloud_error_missing_key">የShotgun API ቁልፍዎን በቅንብሮች ውስጥ ያክሉ።</string>
+    <string name="session_read_aloud_error_unauthorized">የShotgun ቁልፉ ተቀባይነት አላገኘም ወይም የTTS ስልጣኔዎች የሉትም።</string>
+    <string name="session_read_aloud_error_rate_limited">የድምጽ አገልግሎቱ ገደብ ደርሶበታል። ትንሽ ቆይተው እንደገና ይሞክሩ።</string>
+    <string name="session_read_aloud_error_unavailable">የድምጽ አገልግሎቱ አይገኝም።</string>
+    <string name="session_read_aloud_error_invalid_response">የድምጽ አገልግሎቱ ያልተጠበቀ ምላሽ መልሷል።</string>
+    <string name="session_read_aloud_error_playback">ድምጹን ማጫወት አልተቻለም።</string>
 </resources>
