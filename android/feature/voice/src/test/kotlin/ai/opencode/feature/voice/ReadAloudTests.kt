@@ -151,10 +151,10 @@ class ReadAloudTests {
             azureSpacingMs = 0,
         )
         val request = ReadAloudRequest("hello", ReadAloudVoice.BritishRyan, ReadAloudSpeed.Normal, "key")
-        engine.play(request) {}
+        engine.play(request) { _, _ -> }
         assertEquals(1, tokenCalls)
         now += 61_000
-        engine.play(request) {}
+        engine.play(request) { _, _ -> }
         assertEquals(2, tokenCalls)
         assertEquals(2, speechCalls)
 
@@ -166,7 +166,7 @@ class ReadAloudTests {
             azureSpacingMs = 0,
         )
         try {
-            unauthorized.play(request) {}
+            unauthorized.play(request) { _, _ -> }
             fail("expected unauthorized")
         } catch (error: ReadAloudException) {
             assertEquals(ReadAloudFailure.Unauthorized, error.failure)

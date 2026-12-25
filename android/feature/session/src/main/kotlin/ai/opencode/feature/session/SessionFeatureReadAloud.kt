@@ -101,8 +101,12 @@ internal fun SessionFeature.onReadAloudRunningChanged(old: Boolean, new: Boolean
     if (!old && new) stopReadAloud(state, suppressRunEnd = false) else Reduced(state)
 
 internal fun SessionFeature.onReadAloudInterruptingChanged(old: Boolean, new: Boolean, state: State): Reduced<State, Action> = when {
-    !old && new -> stopReadAloud(state, suppressRunEnd = true)
-    old && !new && state.isRunning -> stopReadAloud(state, suppressRunEnd = false)
+    !old && new -> if (experimentalFeatures(ExperimentalFeature.readAloud)) {
+        stopReadAloud(state, suppressRunEnd = true)
+    } else {
+        Reduced(state)
+    }
+    old && !new && state.isRunning && state.readAloud.suppressRunEnd -> stopReadAloud(state, suppressRunEnd = false)
     else -> Reduced(state)
 }
 
@@ -149,6 +153,7 @@ private fun latestAssistantReply(items: List<OpenCodeTranscriptItem>): Assistant
 }
 
 internal fun SessionFeature.maybeAutoRead(state: State): Reduced<State, Action> {
+    if (!experimentalFeatures(ExperimentalFeature.readAloud)) return Reduced(state)
     val reply = latestAssistantReply(state.items) ?: return Reduced(state)
     val current = state.readAloud
     val suppressed = current.suppressRunEnd
@@ -160,7 +165,6 @@ internal fun SessionFeature.maybeAutoRead(state: State): Reduced<State, Action> 
     )
     if (reply.key == current.handledReplyKey) return Reduced(handled)
     if (suppressed) return Reduced(handled)
-    if (!experimentalFeatures(ExperimentalFeature.readAloud)) return Reduced(handled)
     val session = state.session ?: return Reduced(handled)
     if (session.parentID != null) return Reduced(handled)
     if (!state.watchesTranscript || state.isRunning || state.callOwnsAudio) return Reduced(handled)
