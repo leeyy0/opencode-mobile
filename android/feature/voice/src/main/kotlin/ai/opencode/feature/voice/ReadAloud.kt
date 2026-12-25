@@ -278,7 +278,10 @@ internal class ReadAloudEngine(
             }
         } finally {
             withContext(NonCancellable) {
-                runCatching { audioPlayer.stop() }
+                try {
+                    audioPlayer.stop()
+                } catch (_: Exception) {
+                }
             }
         }
     }

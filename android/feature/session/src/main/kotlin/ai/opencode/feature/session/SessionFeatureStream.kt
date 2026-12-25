@@ -606,7 +606,8 @@ private fun SessionFeature.refreshResponse(
         }
     }
     s = s.updateObservedSession(observed)
-    val autoRead = if (inFlight.reason == RefreshReason.RunState) maybeAutoRead(s) else Reduced(s)
+    val autoRead: Reduced<SessionFeature.State, Action> =
+        if (inFlight.reason == RefreshReason.RunState) maybeAutoRead(s) else Reduced(s)
     s = autoRead.state
     return Reduced(
         s,

@@ -27,7 +27,7 @@ fun spokenReplyText(texts: List<String>): String {
                 is OpenCodeMarkdownBlock.Kind.Files,
                 is OpenCodeMarkdownBlock.Kind.Math,
                 is OpenCodeMarkdownBlock.Kind.Mermaid,
-                OpenCodeMarkdownBlock.Kind.Divider,
+                OpenCodeMarkdownBlock.Kind.Divider
                 -> null
             }
             if (spoken == null) continue
