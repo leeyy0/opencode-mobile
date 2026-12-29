@@ -318,5 +318,5 @@
     <string name="settings_read_aloud_key_placeholder">貼上你的 Shotgun 金鑰</string>
     <string name="settings_read_aloud_voice">語音</string>
     <string name="settings_read_aloud_speed">速度</string>
-    <string name="settings_read_aloud_footer">自動透過 Shotgun 的 normalizer 和 Azure Speech 朗讀已完成的回覆。這把金鑰需要具备 normalize 和 Azure 權限。</string>
+    <string name="settings_read_aloud_footer">使用 Shotgun 的 normalizer 和 Azure Speech，在助理回覆上加一個「朗讀」按鈕。金鑰需要 normalize 和 Azure 的權限範圍。</string>
 </resources>

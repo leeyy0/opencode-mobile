@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Shotgun түлхүүрээ буулгах</string>
     <string name="settings_read_aloud_voice">Дуу хоолой</string>
     <string name="settings_read_aloud_speed">Хурд</string>
-    <string name="settings_read_aloud_footer">Дууссан хариултуудыг Shotgun-ын нормализер ба Azure Speech-ээр автоматаар уншина. Түлхүүрд normalize ба Azure хамрах хүрээ хэрэгтэй.</string>
+    <string name="settings_read_aloud_footer">Shotgun-ийн нормчлогч ба Azure Speech ашиглан туслахын хариултуудад «Дуугаар унших» товчийг нэмнэ. Түлхүүрт normalize ба Azure хамрах хүрээ хэрэгтэй.</string>
 </resources>

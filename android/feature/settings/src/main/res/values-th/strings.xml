@@ -318,5 +318,5 @@
     <string name="settings_read_aloud_key_placeholder">วางคีย์ Shotgun ของคุณ</string>
     <string name="settings_read_aloud_voice">เสียง</string>
     <string name="settings_read_aloud_speed">ความเร็ว</string>
-    <string name="settings_read_aloud_footer">อ่านคำตอบที่เสร็จแล้วอัตโนมัติผ่าน normalizer ของ Shotgun และ Azure Speech คีย์ต้องมี scope ของ normalize และ Azure</string>
+    <string name="settings_read_aloud_footer">เพิ่มปุ่มอ่านออกเสียงในคำตอบของผู้ช่วย โดยใช้ตัวปรับแต่งข้อความปกติของ Shotgun และ Azure Speech คีย์ต้องมี scope สำหรับ normalize และ Azure</string>
 </resources>

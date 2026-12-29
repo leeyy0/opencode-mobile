@@ -661,6 +661,7 @@ object SessionTranscriptView {
         // Since You Left was removed in iOS cd6be7c6; the transcript's action goes with it.
         TranscriptAction.ShowEarlierTapped -> Action.ShowEarlierTapped
         is TranscriptAction.CopyTextTapped -> Action.CopyTextTapped(action.text)
+        is TranscriptAction.ReadAloudTapped -> Action.ReadAloudTapped(action.replyID, action.texts)
         is TranscriptAction.QuoteTextTapped -> Action.QuoteTextTapped(action.text)
         is TranscriptAction.LinkMenu -> Action.LinkMenu(action.action, action.url)
         is TranscriptAction.LinkTapped -> Action.LinkTapped(action.url)

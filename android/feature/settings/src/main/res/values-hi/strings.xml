@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">अपनी Shotgun कुंजी पेस्ट करें</string>
     <string name="settings_read_aloud_voice">आवाज़</string>
     <string name="settings_read_aloud_speed">गति</string>
-    <string name="settings_read_aloud_footer">पूरे हुए जवाबों को अपने आप Shotgun के नॉर्मलाइज़र और Azure Speech से ज़ोर से पढ़ता है। इस कुंजी को normalize और Azure स्कोप चाहिए।</string>
+    <string name="settings_read_aloud_footer">Shotgun के नॉर्मलाइज़र और Azure Speech की मदद से असिस्टेंट के जवाबों में ज़ोर से पढ़ें बटन जोड़ता है। इस कुंजी को normalize और Azure स्कोप चाहिए।</string>
 </resources>

@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Liitä Shotgun-avaimesi</string>
     <string name="settings_read_aloud_voice">Ääni</string>
     <string name="settings_read_aloud_speed">Nopeus</string>
-    <string name="settings_read_aloud_footer">Lukee valmiit vastaukset automaattisesti Shotgunin normalisoijan ja Azure Speechin kautta. Avaimessa tarvitaan normalize- ja Azure-oikeudet.</string>
+    <string name="settings_read_aloud_footer">Lisää avustajan vastauksiin \"Lue ääneen\" -painikon, joka käyttää Shotgunin normalisoijaa ja Azure Speechia. Avaimeen tarvitaan normalize- ja Azure-scopet.</string>
 </resources>

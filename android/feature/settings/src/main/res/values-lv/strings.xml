@@ -328,5 +328,5 @@
     <string name="settings_read_aloud_key_placeholder">Ielīmēt savu Shotgun atslēgu</string>
     <string name="settings_read_aloud_voice">Balss</string>
     <string name="settings_read_aloud_speed">Ātrums</string>
-    <string name="settings_read_aloud_footer">Automātiski nolasījis pabeigtas atbilzes, izmantojot Shotgun normalizētāju un Azure Speech. Atslēgai vajadzīgas normalize un Azure apjoma tiesības.</string>
+    <string name="settings_read_aloud_footer">Pievieno asistentu atbildēm pogu “Lasīt skaļi”, izmantojot Shotgun normalizētāju un Azure Speech. Atslēgai jābūt ar normalize un Azure apjomiem.</string>
 </resources>

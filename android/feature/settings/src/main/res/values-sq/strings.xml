@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Ngjit tastin tënd Shotgun</string>
     <string name="settings_read_aloud_voice">Zëri</string>
     <string name="settings_read_aloud_speed">Shpejtësia</string>
-    <string name="settings_read_aloud_footer">Lexon automatikisht përgjigjet e përfunduara përmes normalizuesit të Shotgun dhe Azure Speech. Tasti i duhen drejtimet normalize dhe Azure.</string>
+    <string name="settings_read_aloud_footer">Shton një buton «Lexo me zë» te përgjigjet e asistentit, me normalizuesin e Shotgun dhe Azure Speech. Tasti duhet të ketë fushat normalize dhe Azure.</string>
 </resources>

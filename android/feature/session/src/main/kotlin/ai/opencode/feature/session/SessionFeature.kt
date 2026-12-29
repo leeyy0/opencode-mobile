@@ -606,6 +606,8 @@ class SessionFeature : Reducer<SessionFeature.State, SessionFeature.Action> {
         data class CopyTextTapped(val text: String) : Action
         /** Selected text in an assistant reply quoted into the composer draft. */
         data class QuoteTextTapped(val text: String) : Action
+        /** The Read Aloud button under a finished assistant reply. */
+        data class ReadAloudTapped(val replyID: String, val texts: List<String>) : Action
         data class ReadAloudChunkStarted(val generation: Int, val index: Int, val total: Int) : Action
         data class ReadAloudFinished(val generation: Int) : Action
         data class ReadAloudFailed(val generation: Int, val failure: ReadAloudFailure) : Action

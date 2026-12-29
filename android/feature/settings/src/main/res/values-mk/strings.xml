@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Залепи го твојот клуч за Shotgun</string>
     <string name="settings_read_aloud_voice">Глас</string>
     <string name="settings_read_aloud_speed">Брзина</string>
-    <string name="settings_read_aloud_footer">Самостојно читај ги завршените одговори преку нормализаторот на Shotgun и Azure Speech. Клучот ги бара опсезите normalize и Azure.</string>
+    <string name="settings_read_aloud_footer">Додава копче „Читај наглас“ кај одговорите на асистентот, со нормализаторот на Shotgun и Azure Speech. Клучот бара опсезите normalize и Azure.</string>
 </resources>

@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Επικολλήστε το κλειδί σας Shotgun</string>
     <string name="settings_read_aloud_voice">Φωνή</string>
     <string name="settings_read_aloud_speed">Ταχύτητα</string>
-    <string name="settings_read_aloud_footer">Διαβάζει αυτόματα τις ολοκληρωμένες απαντήσεις μέσω του normalizer του Shotgun και του Azure Speech. Το κλειδί χρειάζεται τα δικαιώματα normalize και Azure.</string>
+    <string name="settings_read_aloud_footer">Προσθέτει κουμπί Ανάγνωση σε φωνητικά στις απαντήσεις του βοηθού, χρησιμοποιώντας τον κανονικοποιητή του Shotgun και το Azure Speech. Το κλειδί χρειάζεται τα πεδία normalize και Azure.</string>
 </resources>

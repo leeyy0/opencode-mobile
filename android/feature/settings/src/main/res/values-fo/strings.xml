@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Set Shotgun-lykil inn</string>
     <string name="settings_read_aloud_voice">Rødd</string>
     <string name="settings_read_aloud_speed">Ferð</string>
-    <string name="settings_read_aloud_footer">Les liðugt svar sjálvvirkt gjøgnum Shotgun sin normalizer og Azure Speech. Lykilin skal hava normalize og Azure scope.</string>
+    <string name="settings_read_aloud_footer">Leggur ein \"Les upp\" knút at svar frá assistentinum, við Shotgun\'s normalizer og Azure Speech. Lyklurin skal hava normalize- og Azure-scopini.</string>
 </resources>

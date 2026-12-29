@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">የShotgun ቁልፍዎን ይለጥፉ</string>
     <string name="settings_read_aloud_voice">ድምጽ</string>
     <string name="settings_read_aloud_speed">ፍጥነት</string>
-    <string name="settings_read_aloud_footer">የተጠናቀቁ ምላሾችን በራስ-ሰር በShotgun normalizer እና Azure Speech ያነባል። ቁልፉ normalize እና Azure ስኮፖችን ያስፈልገዋል።</string>
+    <string name="settings_read_aloud_footer">ለረዳቱ ምላሾች የ\"በድምጽ አንብብ\" አዝራር ያክላል፤ የShotgun መደበኛ ማስተካከያውንና Azure Speech ይጠቀማል። ቁልፉ normalize እና Azure ስኮፖችን ያስፈልገዋል።</string>
 </resources>

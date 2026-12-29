@@ -328,5 +328,5 @@
     <string name="settings_read_aloud_key_placeholder">Collez votre clé Shotgun</string>
     <string name="settings_read_aloud_voice">Voix</string>
     <string name="settings_read_aloud_speed">Vitesse</string>
-    <string name="settings_read_aloud_footer">Lit automatiquement les réponses terminées via le normaliseur de Shotgun et Azure Speech. La clé doit inclure les portées normalize et Azure.</string>
+    <string name="settings_read_aloud_footer">Ajoute un bouton de lecture à voix haute aux réponses de l’assistant, grâce au normaliseur de Shotgun et à Azure Speech. La clé doit inclure les scopes normalize et Azure.</string>
 </resources>

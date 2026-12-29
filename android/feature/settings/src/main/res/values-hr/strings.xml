@@ -328,5 +328,5 @@
     <string name="settings_read_aloud_key_placeholder">Zalijepi svoj Shotgun ključ</string>
     <string name="settings_read_aloud_voice">Glas</string>
     <string name="settings_read_aloud_speed">Brzina</string>
-    <string name="settings_read_aloud_footer">Dovršene odgovore automatski čita kroz Shotgunov normalizator i Azure Speech. Ključ treba opsege normalize i Azure.</string>
+    <string name="settings_read_aloud_footer">Dodaje gumb za glasovno čitanje uz odgovore asistenta, koristeći Shotgunov normalizator i Azure Speech. Ključ treba opsege normalize i Azure.</string>
 </resources>

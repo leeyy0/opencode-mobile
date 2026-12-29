@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Plak je Shotgun-sleutel</string>
     <string name="settings_read_aloud_voice">Stem</string>
     <string name="settings_read_aloud_speed">Snelheid</string>
-    <string name="settings_read_aloud_footer">Leest voltooide reacties automatisch via de normalizer van Shotgun en Azure Speech. De sleutel heeft de normalize- en Azure-scopes nodig.</string>
+    <string name="settings_read_aloud_footer">Voegt een knop Voorlezen toe aan reacties van de assistent, met de normalizer van Shotgun en Azure Speech. De sleutel heeft de scopes normalize en Azure nodig.</string>
 </resources>

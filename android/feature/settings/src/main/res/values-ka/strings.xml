@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">ჩასვით თქვენი Shotgun-ის გასაღები</string>
     <string name="settings_read_aloud_voice">ხმა</string>
     <string name="settings_read_aloud_speed">სიჩქარე</string>
-    <string name="settings_read_aloud_footer">დასრულებულ პასუხებს ავტომატურად კითხულობს Shotgun-ის ნორმალაიზერით და Azure Speech-ით. გასაღებს სჭირდება normalize და Azure სკოპები.</string>
+    <string name="settings_read_aloud_footer">ასისტენტის პასუხებს დაამატებს „ხმამაღლა კითხვის“ ღილაკს, რომელიც Shotgun-ის ნორმალიზატორსა და Azure Speech-ს იყენებს. გასაღებს სჭირდება normalize და Azure სკოპები.</string>
 </resources>

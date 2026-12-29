@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">اپنی Shotgun کلید چپکاؤ</string>
     <string name="settings_read_aloud_voice">آواز</string>
     <string name="settings_read_aloud_speed">رفتار</string>
-    <string name="settings_read_aloud_footer">پورے ہوئے جواباں نوں خودکار طور تے Shotgun دے نارملائزر تے Azure Speech راولیں پڑھدا اے۔ کلید نوں normalize تے Azure سکوپ چاہیدیاں نیں۔</string>
+    <string name="settings_read_aloud_footer">Shotgun دے نارملائزر تے Azure Speech نال اسسٹنٹ جواباں وچ بول کے پڑھو بٹن شامل کردا اے۔ کلید نوں normalize تے Azure اسکوپ چاہیدے نیں۔</string>
 </resources>

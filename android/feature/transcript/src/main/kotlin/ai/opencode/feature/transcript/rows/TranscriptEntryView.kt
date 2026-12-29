@@ -75,7 +75,11 @@ fun TranscriptEntryView(
             is TranscriptEntry.ToolGroup -> InlineToolGroupView(entry, rowID, entry.tools, props.subagents)
             is TranscriptEntry.ReplyEnd -> {
                 val actions: @Composable () -> Unit = {
-                    ReplyActions(entry.texts) { context.send(TranscriptAction.CopyTextTapped(it)) }
+                    ReplyActions(
+                        texts = entry.texts,
+                        onCopy = { context.send(TranscriptAction.CopyTextTapped(it)) },
+                        onReadAloud = { context.send(TranscriptAction.ReadAloudTapped(entry.id, entry.texts)) },
+                    )
                 }
                 // The reply's links sit above its Copy row (iOS `LinkPreviewReplyEnd`).
                 LinkPreviewReplyEnd(entry.texts, key = rowID, entryID = entry.id, actions = actions)

@@ -318,5 +318,5 @@
     <string name="settings_read_aloud_key_placeholder">သင့် Shotgun သော့ကို ကူးထည့်ပါ</string>
     <string name="settings_read_aloud_voice">အသံ</string>
     <string name="settings_read_aloud_speed">အမြန်နှုန်း</string>
-    <string name="settings_read_aloud_footer">ပြီးစီးပြီဖြစ်သော ပြန်စာများကို Shotgun ၏ normalizer နှင့် Azure Speech ကို အသုံးပြု၍ အလိုအလျောက် အသံဖြင့် ဖတ်ပေးသည်။ သော့တွင် normalize နှင့် Azure scope များ လိုအပ်သည်။</string>
+    <string name="settings_read_aloud_footer">အေးဂျင့်၏ ပြန်စာများထဲတွင် အသံဖြင့် ဖတ်ပြရန် ခလုတ်ကို ထည့်ပေးသည်။ Shotgun ၏ normalizer နှင့် Azure Speech ကို အသုံးပြုသည်။ သော့တွင် normalize နှင့် Azure scope များ လိုအပ်သည်။</string>
 </resources>

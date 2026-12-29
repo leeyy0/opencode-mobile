@@ -333,5 +333,5 @@
     <string name="settings_read_aloud_key_placeholder">Vložte svůj klíč Shotgun</string>
     <string name="settings_read_aloud_voice">Hlas</string>
     <string name="settings_read_aloud_speed">Rychlost</string>
-    <string name="settings_read_aloud_footer">Dokončené odpovědi předčítá automaticky přes Shotgunův normalizér a Azure Speech. Klíč potřebuje oprávnění normalize a Azure.</string>
+    <string name="settings_read_aloud_footer">Přidá do odpovědí asistenta tlačítko Předčítání pomocí normalizéru Shotgunu a Azure Speech. Klíč potřebuje rozsahy normalize a Azure.</string>
 </resources>

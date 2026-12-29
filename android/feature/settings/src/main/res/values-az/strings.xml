@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Shotgun açarınızı yapışdırın</string>
     <string name="settings_read_aloud_voice">Səs</string>
     <string name="settings_read_aloud_speed">Sürət</string>
-    <string name="settings_read_aloud_footer">Tamamlanan cavabları avtomatik olaraq Shotgunun normalizeri və Azure Speech vasitəsilə səsləndirir. Açarın normalize və Azure scope-ları lazımdır.</string>
+    <string name="settings_read_aloud_footer">Shotgun-un normalizeri və Azure Speech istifadə edərək asistent cavablarına Səsli oxu düyməsi əlavə edir. Açarın normalize və Azure scope-ları lazımdır.</string>
 </resources>

@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">ඔබේ Shotgun යතුර අලවන්න</string>
     <string name="settings_read_aloud_voice">හඬ</string>
     <string name="settings_read_aloud_speed">වේගය</string>
-    <string name="settings_read_aloud_footer">සම්පූර්ණ පිළිතුරු Shotgun හි normalizer සහ Azure Speech හරහා ස්වයංක්‍රීයව හඬින් කියවයි. එම යතුරට normalize සහ Azure ක්ෂේත්‍ර අවශ්‍යයි.</string>
+    <string name="settings_read_aloud_footer">Shotgun හි normalizer එක සහ Azure Speech භාවිතා කරමින්, ආධාරක පිළිතුරු වලට \"හඬින් කියවන්න\" බොත්තමක් එකතු කරයි. එම යතුරට normalize සහ Azure පරාස අවශ්‍යයි.</string>
 </resources>

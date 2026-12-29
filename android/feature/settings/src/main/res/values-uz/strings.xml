@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Shotgun kalitingizni joylashtiring</string>
     <string name="settings_read_aloud_voice">Ovoz</string>
     <string name="settings_read_aloud_speed">Tezlik</string>
-    <string name="settings_read_aloud_footer">Yaklangan javoblarni Shotgun normalizeri va Azure Speech orqali avtomatik o\'qiydi. Kalitda normalize va Azure scope\'lari kerak.</string>
+    <string name="settings_read_aloud_footer">Shotgun normalizeri va Azure Speech yordamida yordamchi javoblariga Ovozli o\'qish tugmasini qo\'shadi. Kalitda normalize va Azure scope\'lari kerak.</string>
 </resources>

@@ -606,9 +606,6 @@ private fun SessionFeature.refreshResponse(
         }
     }
     s = s.updateObservedSession(observed)
-    val autoRead: Reduced<SessionFeature.State, Action> =
-        if (inFlight.reason == RefreshReason.RunState) maybeAutoRead(s) else Reduced(s)
-    s = autoRead.state
     return Reduced(
         s,
         Effect.merge(
@@ -616,7 +613,6 @@ private fun SessionFeature.refreshResponse(
             Effect.send(Action.AcceptedTranscriptUpdated(sessionID = sessionID, items = s.cacheableItems)),
             acknowledgeViewed(refresh.observed, s),
             followup,
-            autoRead.effect,
             if (!s.hasRenderedFirstContentFrame && s.items.isEmpty()) Effect.send(Action.FirstContentFrameRendered) else Effect.none(),
         ),
     )

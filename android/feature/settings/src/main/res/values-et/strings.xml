@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Kleebi oma Shotguni API klahv</string>
     <string name="settings_read_aloud_voice">Hääl</string>
     <string name="settings_read_aloud_speed">Kiirus</string>
-    <string name="settings_read_aloud_footer">Loeb lõpetatud vastused automaatselt läbi Shotguni normaali ja Azure Speechi. Klahv vajab normalize ja Azure\'i ulatusi.</string>
+    <string name="settings_read_aloud_footer">Lisa abienta vastustesse nupp „Loe ette“, kasutades Shotguni normaalistrit ja Azure Speechi. Klahv vajab normalize ja Azure\'i volitusi.</string>
 </resources>

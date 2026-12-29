@@ -197,7 +197,6 @@ internal fun SessionFeature.composedBody(): Reducer<State, Action> {
                 Reduced(watched.state, Effect.merge(Effect.send(Action.RefreshRequested(RefreshReason.RunState)), watched.effect))
             }
             .onChange({ it.isRunning }) { old, new, state -> onReadAloudRunningChanged(old, new, state) }
-            .onChange({ it.isInterrupting }) { old, new, state -> onReadAloudInterruptingChanged(old, new, state) }
             .onChange({ it.callOwnsAudio }) { old, new, state -> onReadAloudAudioConflictChanged(old, new, state) }
             .onChange({ it.hasLiveDictation || it.dictationHold != null }) { old, new, state ->
                 onReadAloudAudioConflictChanged(old, new, state)

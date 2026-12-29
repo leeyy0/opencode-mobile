@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Տեղադրեք ձեր Shotgun բանալին</string>
     <string name="settings_read_aloud_voice">Ձայն</string>
     <string name="settings_read_aloud_speed">Արագություն</string>
-    <string name="settings_read_aloud_footer">Ավարտված պատասխանները կարդում է ավտոմատ՝ Shotgun-ի նորմալայզերի և Azure Speech-ի միջոցով։ Բանալին պահանջում է normalize և Azure իրավասությունները։</string>
+    <string name="settings_read_aloud_footer">Ավելացնում է «Բարձրաձայն կարդալ» կոճակ օգնականի պատասխաններում՝ Shotgun-ի նորմալայզերի և Azure Speech-ի հաշվին։ Բանալին պետք է ունենա normalize և Azure շրջանակները։</string>
 </resources>

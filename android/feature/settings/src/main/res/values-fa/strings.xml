@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">کلید Shotgun خود را بچسبانید</string>
     <string name="settings_read_aloud_voice">صدا</string>
     <string name="settings_read_aloud_speed">سرعت</string>
-    <string name="settings_read_aloud_footer">پاسخ‌های تکمیل‌شده را به‌صورت خودکار از طریق نرمال‌ساز Shotgun و Azure Speech می‌خواند. این کلید به scopeهای normalize و Azure نیاز دارد.</string>
+    <string name="settings_read_aloud_footer">دکمه بلندخوانی را به پاسخ‌های دستیار اضافه می‌کند و از نرمال‌ساز Shotgun و Azure Speech استفاده می‌کند. این کلید به اسکوپ‌های normalize و Azure نیاز دارد.</string>
 </resources>

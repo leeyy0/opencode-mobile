@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Shotgun açaryňyzy goýuň</string>
     <string name="settings_read_aloud_voice">Ses</string>
     <string name="settings_read_aloud_speed">Tizlik</string>
-    <string name="settings_read_aloud_footer">Tamamlanan jogaplary Shotgun normalizatory we Azure Speech arkaly awtomatik okaýar. Açarda normalize we Azure ugurlary gerek.</string>
+    <string name="settings_read_aloud_footer">Shotgun-yň normalizatory we Azure Speech arkaly agent jogaplaryna \"Sesi okap bermek\" düwmesini goşýar. Açarda normalize we Azure göwrümleri bolmaly.</string>
 </resources>

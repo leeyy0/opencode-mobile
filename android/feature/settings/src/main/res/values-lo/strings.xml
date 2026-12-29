@@ -318,5 +318,5 @@
     <string name="settings_read_aloud_key_placeholder">ວາງລະຫັດ Shotgun ຂອງເຈົ້າ</string>
     <string name="settings_read_aloud_voice">ສຽງ</string>
     <string name="settings_read_aloud_speed">ຄວາມໄວ</string>
-    <string name="settings_read_aloud_footer">ອ່ານຄຳຕອບທີ່ສຳເລັດແລ້ວອັດຕະໂນມັດຜ່ານ normalizer ຂອງ Shotgun ແລະ Azure Speech. ລະຫັດຕ້ອງມີ scope ຂອງ normalize ແລະ Azure.</string>
+    <string name="settings_read_aloud_footer">ເພີ່ມປຸ່ມອ່ານສຽງອອກໃຫ້ຄຳຕອບຂອງຜູ້ຊ່ວຍ ໂດຍໃຊ້ຕົວປັບປຸງຂອງ Shotgun ແລະ Azure Speech. ລະຫັດຕ້ອງມີ scope normalize ແລະ Azure.</string>
 </resources>

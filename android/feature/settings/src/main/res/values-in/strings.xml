@@ -318,5 +318,5 @@
     <string name="settings_read_aloud_key_placeholder">Tempel kunci Shotgun Anda</string>
     <string name="settings_read_aloud_voice">Suara</string>
     <string name="settings_read_aloud_speed">Kecepatan</string>
-    <string name="settings_read_aloud_footer">Membacakan balasan yang sudah selesai secara otomatis lewat normalizer Shotgun dan Azure Speech. Kunci ini memerlukan scope normalize dan Azure.</string>
+    <string name="settings_read_aloud_footer">Menambahkan tombol Bacakan ke balasan asisten dengan normalizer Shotgun dan Azure Speech. Kunci ini memerlukan scope normalize dan Azure.</string>
 </resources>

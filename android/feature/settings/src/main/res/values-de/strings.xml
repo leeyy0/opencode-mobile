@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Shotgun-Schlüssel einfügen</string>
     <string name="settings_read_aloud_voice">Stimme</string>
     <string name="settings_read_aloud_speed">Geschwindigkeit</string>
-    <string name="settings_read_aloud_footer">Liest abgeschlossene Antworten automatisch über Shotguns Normalizer und Azure Speech. Der Schlüssel benötigt die Scopes normalize und Azure.</string>
+    <string name="settings_read_aloud_footer">Fügt Antworten des Assistenten eine Vorlesen-Schaltfläche hinzu – mit Shotguns Normalisierer und Azure Speech. Der Schlüssel benötigt die Scopes normalize und Azure.</string>
 </resources>

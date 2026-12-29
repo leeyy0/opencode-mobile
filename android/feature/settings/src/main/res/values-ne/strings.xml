@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">आफ्नो Shotgun कुञ्जी टाँस्नुहोस्</string>
     <string name="settings_read_aloud_voice">आवाज</string>
     <string name="settings_read_aloud_speed">गति</string>
-    <string name="settings_read_aloud_footer">सम्पन्न जवाफहरूलाई Shotgun को नर्मलाइजर र Azure Speech मार्फत स्वचालित रूपमा पढ्छ। यस कुञ्जीलाई normalize र Azure स्कोप चाहिन्छ।</string>
+    <string name="settings_read_aloud_footer">Shotgun को नर्मलाइजर र Azure Speech प्रयोग गरेर सहायकका जवाफहरूमा ठूलो स्वरमा पढ्नुहोस् बटन थप्छ। यो कुञ्जीलाई normalize र Azure स्कोप चाहिन्छ।</string>
 </resources>

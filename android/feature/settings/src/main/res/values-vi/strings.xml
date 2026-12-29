@@ -318,5 +318,5 @@
     <string name="settings_read_aloud_key_placeholder">Dán khóa Shotgun của bạn</string>
     <string name="settings_read_aloud_voice">Giọng nói</string>
     <string name="settings_read_aloud_speed">Tốc độ</string>
-    <string name="settings_read_aloud_footer">Tự động đọc các phản hồi đã hoàn thành qua bộ chuẩn hóa của Shotgun và Azure Speech. Khóa này cần các quyền normalize và Azure.</string>
+    <string name="settings_read_aloud_footer">Thêm nút Đọc to vào các phản hồi của trợ lý, dùng bộ chuẩn hóa của Shotgun và Azure Speech. Khóa này cần phạm vi normalize và Azure.</string>
 </resources>

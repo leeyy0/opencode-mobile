@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Калиди Shotgun-и худро часбонед</string>
     <string name="settings_read_aloud_voice">Овоз</string>
     <string name="settings_read_aloud_speed">Суръат</string>
-    <string name="settings_read_aloud_footer">Ҷавобҳои анҷомёбударо ба таври худкор тавассути нормализатори Shotgun ва Azure Speech мехонад. Калид ба ҳудудҳои normalize ва Azure ниёз дорад.</string>
+    <string name="settings_read_aloud_footer">Ба ҷавобҳои ёрдамчӣ тугмаи «Баланд хондан»-ро илова мекунад, бо normalizer-и Shotgun ва Azure Speech. Калид ба соҳаҳои normalize ва Azure ниёз дорад.</string>
 </resources>

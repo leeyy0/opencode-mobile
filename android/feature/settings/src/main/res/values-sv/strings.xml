@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Klistra in din Shotgun-nyckel</string>
     <string name="settings_read_aloud_voice">Röst</string>
     <string name="settings_read_aloud_speed">Hastighet</string>
-    <string name="settings_read_aloud_footer">Läser upp slutförda svar automatiskt via Shotguns normalizer och Azure Speech. Nyckeln behöver behörigheterna normalize och Azure.</string>
+    <string name="settings_read_aloud_footer">Lägger till en knapp för uppläsning på assistentens svar med Shotguns normalizer och Azure Speech. Nyckeln behöver omfattningarna normalize och Azure.</string>
 </resources>

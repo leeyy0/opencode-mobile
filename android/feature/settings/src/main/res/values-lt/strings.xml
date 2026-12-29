@@ -333,5 +333,5 @@
     <string name="settings_read_aloud_key_placeholder">Įklijuokite savo Shotgun raktą</string>
     <string name="settings_read_aloud_voice">Balsas</string>
     <string name="settings_read_aloud_speed">Greitis</string>
-    <string name="settings_read_aloud_footer">Atliktus atsakymus skaito automatiškai per „Shotgun“ normalizatorių ir „Azure Speech“. Raktui reikia „normalize“ ir „Azure“ apimčių.</string>
+    <string name="settings_read_aloud_footer">Prie asistento atsakymų pridedamas „Skaityti garsiai“ mygtukas, naudojantis Shotgun normalizatoriumi ir Azure Speech. Raktui reikia „normalize“ ir „Azure“ apimčių.</string>
 </resources>

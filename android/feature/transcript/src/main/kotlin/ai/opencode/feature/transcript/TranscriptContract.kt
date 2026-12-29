@@ -23,6 +23,8 @@ sealed interface TranscriptAction {
     data class NewMessagesFit(val generation: Int) : TranscriptAction
     data object ShowEarlierTapped : TranscriptAction
     data class CopyTextTapped(val text: String) : TranscriptAction
+    /** Read a finished assistant reply's text aloud. */
+    data class ReadAloudTapped(val replyID: String, val texts: List<String>) : TranscriptAction
     data class QuoteTextTapped(val text: String) : TranscriptAction
     data class LinkMenu(val action: LinkMenuAction, val url: String) : TranscriptAction
     data class LinkTapped(val url: String) : TranscriptAction

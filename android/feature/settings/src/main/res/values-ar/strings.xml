@@ -343,5 +343,5 @@
     <string name="settings_read_aloud_key_placeholder">الصق مفتاح Shotgun</string>
     <string name="settings_read_aloud_voice">الصوت</string>
     <string name="settings_read_aloud_speed">السرعة</string>
-    <string name="settings_read_aloud_footer">يقرأ الردود المكتملة تلقائيًا عبر مُطبّع Shotgun وAzure Speech. يحتاج المفتاح إلى نطاقَي normalize وAzure.</string>
+    <string name="settings_read_aloud_footer">يضيف زر «قراءة صوتية» إلى ردود المساعد باستخدام مُطبّع Shotgun وAzure Speech. يحتاج المفتاح إلى نطاقَي normalize وAzure.</string>
 </resources>

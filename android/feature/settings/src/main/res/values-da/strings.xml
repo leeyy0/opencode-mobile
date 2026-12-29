@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Indsæt din Shotgun-nøgle</string>
     <string name="settings_read_aloud_voice">Stemme</string>
     <string name="settings_read_aloud_speed">Hastighed</string>
-    <string name="settings_read_aloud_footer">Læser afsluttede svar automatisk via Shotguns normalizer og Azure Speech. Nøgle skal have normalize- og Azure-scopes.</string>
+    <string name="settings_read_aloud_footer">Tilføjer en Læs op-knap til assistentens svar ved hjælp af Shotguns normalizer og Azure Speech. Nøklen skal have normalize- og Azure-scope.</string>
 </resources>

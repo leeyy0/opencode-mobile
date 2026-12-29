@@ -328,5 +328,5 @@
     <string name="settings_read_aloud_key_placeholder">Enganxa la tecla de Shotgun</string>
     <string name="settings_read_aloud_voice">Veu</string>
     <string name="settings_read_aloud_speed">Velocitat</string>
-    <string name="settings_read_aloud_footer">Llegeix les respostes completades automàticament amb el normalitzador del Shotgun i l\'Azure Speech. La tecla necessita els àmbits normalize i Azure.</string>
+    <string name="settings_read_aloud_footer">Afegeix un botó de Llegeix en veu alta a les respostes de l\'assistent amb el normalitzador de Shotgun i l\'Azure Speech. La tecla necessita els àmbits normalize i Azure.</string>
 </resources>

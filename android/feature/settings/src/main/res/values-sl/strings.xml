@@ -333,5 +333,5 @@
     <string name="settings_read_aloud_key_placeholder">Prilepi svoj ključ Shotgun</string>
     <string name="settings_read_aloud_voice">Glas</string>
     <string name="settings_read_aloud_speed">Hitrost</string>
-    <string name="settings_read_aloud_footer">Dokončane odgovore samodejno prebere prek Shotgunovega normalizerja in Azure Speech. Ključ potrebuje obsege normalize in Azure.</string>
+    <string name="settings_read_aloud_footer">Dodaja gumb Branje na glas odgovorom pomočnika z uporabo normalizatorja Shotgun in Azure Speech. Ključ potrebuje obsega normalize in Azure.</string>
 </resources>

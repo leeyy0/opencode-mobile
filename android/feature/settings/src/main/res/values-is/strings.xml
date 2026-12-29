@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Líma Shotgun-lykilinn þinn</string>
     <string name="settings_read_aloud_voice">Rödd</string>
     <string name="settings_read_aloud_speed">Hraði</string>
-    <string name="settings_read_aloud_footer">Lest lokin svör sjálfkrafa gegnum Shotgun normalizer og Azure Speech. Lykillinn þarf normalize- og Azure-heimildir.</string>
+    <string name="settings_read_aloud_footer">Bætir við Lesa hátt-hnapp við svör aðstoðarmanns með normalizer frá Shotgun og Azure Speech. Lykillinn þarf normalize- og Azure-heimildir.</string>
 </resources>

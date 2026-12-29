@@ -328,5 +328,5 @@
     <string name="settings_read_aloud_key_placeholder">הדבק את מפתח Shotgun שלך</string>
     <string name="settings_read_aloud_voice">קול</string>
     <string name="settings_read_aloud_speed">מהירות</string>
-    <string name="settings_read_aloud_footer">מקריא אוטומטית תשובות שהושלמו דרך הנורמלייזר של Shotgun ו-Azure Speech. המפתח דורש את ההרשאות normalize ו-Azure.</string>
+    <string name="settings_read_aloud_footer">מוסיף כפתור הקראה בקול לתשובות העוזר, באמצעות הנרמלר של Shotgun ו-Azure Speech. המפתח דורש את ההיקפים normalize ו-Azure.</string>
 </resources>

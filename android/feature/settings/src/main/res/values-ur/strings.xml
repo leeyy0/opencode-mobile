@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">اپنی Shotgun کلید چسپاں کریں</string>
     <string name="settings_read_aloud_voice">آواز</string>
     <string name="settings_read_aloud_speed">رفتار</string>
-    <string name="settings_read_aloud_footer">مکمل شدہ جوابات خودکار طور پر Shotgun کے نارملائزر اور Azure Speech کے ذریعے پڑھے جاتے ہیں۔ اس کلید کو normalize اور Azure اسکوپ درکار ہیں۔</string>
+    <string name="settings_read_aloud_footer">Shotgun کے نارملائزر اور Azure Speech کی مدد سے اسسٹنٹ کے جوابات میں بلند آواز میں پڑھیں بٹن شامل کرتا ہے۔ اس کلید کو normalize اور Azure اسکوپ درکار ہیں۔</string>
 </resources>

@@ -323,5 +323,5 @@
     <string name="settings_read_aloud_key_placeholder">Lim inn Shotgun-nøkkelen din</string>
     <string name="settings_read_aloud_voice">Stemme</string>
     <string name="settings_read_aloud_speed">Hastighet</string>
-    <string name="settings_read_aloud_footer">Leser fullførte svar automatisk gjennom Shotguns normalizer og Azure Speech. Nøkkelen må ha normalize- og Azure-omfang.</string>
+    <string name="settings_read_aloud_footer">Legger til en Les opp-knapp på assistentsvar, med Shotguns normaliserer og Azure Speech. Nøkkelen trenger normalize- og Azure-tilgang.</string>
 </resources>
